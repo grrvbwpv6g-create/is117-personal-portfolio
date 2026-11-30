@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Project Plan | IS117</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #243247;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #172b4d;
+      color: white;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    header h1 {
+      margin-bottom: 8px;
+    }
+
+    nav {
+      background: #233c60;
+      padding: 15px;
+      text-align: center;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 28px;
+      margin-bottom: 24px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px #0000000d;
+    }
+
+    h2, h3 {
+      color: #172b4d;
+    }
+
+    h2 {
+      border-bottom: 2px solid #dce5ef;
+      padding-bottom: 10px;
+    }
+
+    a {
+      color: #175cb1;
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #e09b24;
+      outline-offset: 4px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #f7f9fc;
+      border: 1px solid #dce5ef;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .selected {
+      border: 2px solid #175cb1;
+    }
+
+    .note {
+      background: #edf3fa;
+      border-left: 4px solid #175cb1;
+      padding: 15px;
+      margin: 18px 0;
+    }
+
+    .status {
+      background: #fff5dc;
+      padding: 12px;
+      border-radius: 6px;
+    }
+
+    .table-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    th, td {
+      border: 1px solid #dce5ef;
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #172b4d;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background: #f7f9fc;
+    }
+
+    .wireframe {
+      background: white;
+      border: 1px solid #aab9cc;
+      padding: 12px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .mock-nav {
+      background: #172b4d;
+      color: white;
+      padding: 10px;
+      font-size: 13px;
+    }
+
+    .mock-block {
+      background: #e5ebf4;
+      color: #172b4d;
+      padding: 18px 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+    }
+
+    .mock-projects {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .mock-card {
+      border: 1px solid #aab9cc;
+      padding: 20px 5px;
+      margin: 5px 0;
+      font-size: 13px;
+    }
+
+    .palette {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .swatch {
+      width: 120px;
+      padding: 15px 8px;
+      text-align: center;
+      border-radius: 6px;
+      border: 1px solid #dce5ef;
+    }
+
+    .story {
+      border-left: 4px solid #175cb1;
+      background: #f7f9fc;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #526174;
+    }
+
+    @media (max-width: 650px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 18px;
+      }
+
+      main {
+        padding: 0 12px;
+      }
+
+      header {
+        padding: 30px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Personal Portfolio Project Plan</h1>
+  <p>Ghazia Javed | Information Systems</p>
+  <p>IS117-007 | Fall 2026</p>
+  <p>Planning Checkpoint — November 30, 2026</p>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="research.html">Research</a>
+  <a href="plan.html" aria-current="page">Plan</a>
+  <a href="Resume.pdf">Resume</a>
+  <a href="https://github.com/grrvbwpv6g-create">GitHub</a>
+  <a href="https://www.linkedin.com/in/ghazia-javed-57a8023aa">LinkedIn</a>
+</nav>
+
+<main>
+
+  <section>
+    <h2>1. Career Direction and Portfolio Goal</h2>
+
+    <p><strong>Target role:</strong> Business Analyst Intern</p>
+
+    <p><strong>Target reader:</strong> Hiring managers and internship recruiters looking for Information Systems students with analytical, communication, teamwork, and problem-solving skills.</p>
+
+    <p><strong>Portfolio goal:</strong> Help hiring managers quickly understand my skills, find examples of my coursework, identify my individual contributions, and access evidence of my work.</p>
+
+    <h3>Connection to Career Research</h3>
+
+    <p>
+      My career research compared the Forward Deployed
+      Engineer internship at Coinbase and the Implementation
+      internship at Fast Enterprises. Both positions involve
+      stakeholder communication, understanding business
+      requirements, technical implementation, and project
+      delivery.
+    </p>
+
+    <p>
+      Fast Enterprises is more closely related to my interest
+      in business analysis because of its client communication,
+      requirements gathering, and business process
+      responsibilities. However, both positions also require
+      technical development skills.
+    </p>
+
+    <p>
+      Based on this research, I want my portfolio to demonstrate
+      research, requirements analysis, decision-making,
+      teamwork, documentation, and technical understanding.
+    </p>
+
+    <p>
+      <a href="research.html">View my complete career research</a>
+    </p>
+
+    <h3>Two Ways to Find Evidence</h3>
+
+    <ol>
+      <li>
+        A hiring manager can start on my portfolio homepage,
+        select a featured project, read my contribution,
+        and open its supporting repository.
+      </li>
+      <li>
+        A hiring manager can use my professional profile
+        and repository links to directly explore my work
+        and verify my project evidence.
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>2. Portfolio Layout Alternatives</h2>
+
+    <p>
+      I considered two different layouts to determine
+      which would make my work easier for hiring
+      managers to find.
+    </p>
+
+    <div class="grid">
+
+      <article class="project-card selected">
+        <h3>Layout A — Project-First</h3>
+
+        <div class="wireframe">
+          <div class="mock-nav">
+            Home | Projects | Resume | About
+          </div>
+
+          <div class="mock-block">
+            <strong>Ghazia Javed</strong><br>
+            Information Systems Student<br>
+            Aspiring Business Analyst
+          </div>
+
+          <strong>Featured Projects</strong>
+
+          <div class="mock-projects">
+            <div class="mock-card">
+              THE EDIT<br>
+              Project Evidence
+            </div>
+
+            <div class="mock-card">
+              CAMPUS LOOP<br>
+              My Contributions
+            </div>
+          </div>
+
+          <div class="mock-block">Skills and Resume</div>
+          <div class="mock-block">GitHub | LinkedIn</div>
+        </div>
+
+        <p>
+          <strong>Advantage:</strong> Hiring managers can
+          immediately find project evidence and understand
+          my contributions.
+        </p>
+
+        <p>
+          <strong>Disadvantage:</strong> My personal background
+          receives less attention at the beginning.
+        </p>
+
+        <p><strong>Decision: Selected layout.</strong></p>
+      </article>
+
+      <article class="project-card">
+        <h3>Layout B — Career-First</h3>
+
+        <div class="wireframe">
+          <div class="mock-nav">
+            Home | About | Resume | Projects
+          </div>
+
+          <div class="mock-block">
+            <strong>About Me</strong><br>
+            Education<br>
+            Career Interests
+          </div>
+
+          <div class="mock-block">
+            Professional Skills and Experience
+          </div>
+
+          <div class="mock-block">View Resume</div>
+
+          <div class="mock-card">THE EDIT</div>
+          <div class="mock-card">CAMPUS LOOP</div>
+
+          <div class="mock-block">GitHub | LinkedIn</div>
+        </div>
+
+        <p>
+          <strong>Advantage:</strong> Introduces my education,
+          professional background, and career interests first.
+        </p>
+
+        <p>
+          <strong>Disadvantage:</strong> Hiring managers
+          may need to scroll farther to find project evidence.
+        </p>
+
+        <p><strong>Decision: Not selected.</strong></p>
+      </article>
+
+    </div>
+
+    <h3>Final Layout Decision</h3>
+
+    <p>
+      I selected Layout A because my main goal is to provide
+      evidence of my skills rather than only describe my
+      background. As a student applying for internships,
+      my coursework and individual contributions can help
+      demonstrate my abilities.
+    </p>
+
+    <p>
+      The resume and professional profiles will still be
+      accessible through the navigation menu.
+    </p>
+
+    <p>
+      These wireframes represent proposed layouts,
+      not completed portfolio pages.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Visual Design Direction</h2>
+
+    <p>
+      I want my portfolio to communicate professionalism,
+      organization, simplicity, and attention to detail.
+      I selected a clean, modern, and minimal design.
+    </p>
+
+    <div class="palette">
+
+      <div class="swatch"
+           style="background:#172b4d;color:white;">
+        Navy<br>#172B4D
+      </div>
+
+      <div class="swatch"
+           style="background:#175cb1;color:white;">
+        Blue<br>#175CB1
+      </div>
+
+      <div class="swatch"
+           style="background:#f7f9fc;color:#243247;">
+        Off-white<br>#F7F9FC
+      </div>
+
+      <div class="swatch"
+           style="background:#243247;color:white;">
+        Charcoal<br>#243247
+      </div>
+
+    </div>
+
+    <p><strong>Typography:</strong> Arial, sans-serif.</p>
+
+    <p>
+      I will use clear headings, readable text, consistent
+      spacing, visible navigation, and organized project
+      cards. The color palette matches my existing
+      documentation website and supports a professional
+      appearance.
+    </p>
+
+    <p>
+      The final color combinations and text sizes will be
+      checked for readability and accessibility.
+    </p>
+  </section>
+
+  <section>
+    <h2>4. Development Tools and Framework Decision</h2>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Criteria</th>
+            <th scope="col">Next.js</th>
+            <th scope="col">SvelteKit</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Framework foundation</td>
+            <td>React</td>
+            <td>Svelte</td>
+          </tr>
+
+          <tr>
+            <td>Reusable components</td>
+            <td>Supported</td>
+            <td>Supported</td>
+          </tr>
+
+          <tr>
+            <td>Responsive design</td>
+            <td>Supported through CSS</td>
+            <td>Supported through CSS</td>
+          </tr>
+
+          <tr>
+            <td>Learning requirements</td>
+            <td>JavaScript and React</td>
+            <td>JavaScript and Svelte</td>
+          </tr>
+
+          <tr>
+            <td>Static website deployment</td>
+            <td>Possible with static export configuration</td>
+            <td>Possible with a static adapter</td>
+          </tr>
+
+          <tr>
+            <td>Decision</td>
+            <td>Selected</td>
+            <td>Alternative</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Selected Framework: Next.js</h3>
+
+    <p>
+      I selected Next.js because it uses React and supports
+      reusable components. This connects directly to the
+      React concepts introduced in the assigned documentary.
+      It will allow me to organize project cards and
+      navigation into reusable parts.
+    </p>
+
+    <p>
+      One disadvantage is that Next.js requires additional
+      learning and deployment configuration compared with
+      my current HTML and CSS documentation website.
+    </p>
+
+    <p>
+      I will investigate static export and GitHub Pages
+      deployment requirements before implementation.
+      I do not need server-side functionality for this
+      portfolio.
+    </p>
+
+    <h3>Supporting Tools</h3>
+
+    <ul>
+      <li>HTML: Website structure and documentation.</li>
+      <li>CSS: Styling and responsive layouts.</li>
+      <li>JavaScript: Interactive functionality.</li>
+      <li>React: Reusable interface components.</li>
+      <li>Next.js: Planned portfolio framework.</li>
+      <li>GitHub: Version control and peer feedback.</li>
+      <li>GitHub Actions: Planned automated deployment.</li>
+      <li>GitHub Pages: Static website hosting.</li>
+      <li>Chrome DevTools: Responsive and mobile testing.</li>
+      <li>Lighthouse: Performance and accessibility measurement.</li>
+    </ul>
+
+    <p>
+      Framework references:
+      <a href="https://nextjs.org/docs">Next.js documentation</a>
+      and
+      <a href="https://svelte.dev/docs/kit">SvelteKit documentation</a>.
+    </p>
+
+    <div class="note">
+      My current documentation website uses HTML and CSS.
+      Next.js is planned for the future portfolio
+      implementation and has not been implemented at
+      this checkpoint.
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Planned Project Stories</h2>
+
+    <div class="grid">
+
+      <article class="project-card">
+        <h3>Project 1 — THE EDIT</h3>
+
+        <p><strong>Type:</strong> T-shirt Brand Studio project.</p>
+
+        <p>
+          <strong>Problem:</strong> Develop a brand identity
+          and website for a white T-shirt brand.
+        </p>
+
+        <p>
+          <strong>My contributions:</strong> I researched
+          clothing websites including UNIQLO, Everlane,
+          and COS, compared design approaches, and
+          documented research and audience decisions.
+        </p>
+
+        <p>
+          <strong>Design decision:</strong> I selected a
+          modernist design direction for THE EDIT based
+          on competitor research and the intended audience.
+        </p>
+
+        <p>
+          <strong>Skills demonstrated:</strong> Research,
+          audience analysis, documentation, design
+          decision-making, and web development.
+        </p>
+
+        <p>
+          <strong>Planned evidence:</strong> Project
+          screenshots, SPEC.md documentation, and
+          relevant repository files and commits.
+        </p>
+
+        <p>
+          <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+            View THE EDIT repository
+          </a>
+        </p>
+
+        <p>
+          <a href="https://grrvbwpv6g-create.github.io/is117-brand-studio/">
+            View THE EDIT website
+          </a>
+        </p>
+
+      </article>
+
+      <article class="project-card">
+        <h3>Project 2 — CAMPUS LOOP</h3>
+
+        <p><strong>Type:</strong> Group business project.</p>
+
+        <p>
+          <strong>Problem:</strong> Develop a practical
+          backpack brand and website that supports
+          university students' everyday needs.
+        </p>
+
+        <p>
+          <strong>My contributions:</strong> I researched
+          Fjallraven Kanken, compared positioning
+          alternatives, developed student persona
+          hypotheses, and participated in peer review
+          and project documentation.
+        </p>
+
+        <p>
+          <strong>Design decision:</strong> I supported
+          the practical campus backpack positioning
+          because it focuses on students' everyday needs.
+        </p>
+
+        <p>
+          <strong>Skills demonstrated:</strong> Business
+          research, requirements analysis, teamwork,
+          customer understanding, and documentation.
+        </p>
+
+        <p>
+          <strong>Planned evidence:</strong> Individual
+          contribution documentation, research records,
+          GitHub issues, and relevant commits.
+        </p>
+
+        <p>
+          <a href="https://github.com/mfnu906-ship-it/is117-group-business">
+            View CAMPUS LOOP repository
+          </a>
+        </p>
+
+        <p>
+          <a href="https://mfnu906-ship-it.github.io/is117-group-business/research.html">
+            View group research documentation
+          </a>
+        </p>
+
+      </article>
+
+    </div>
+
+    <p class="note">
+      The final portfolio will distinguish my individual
+      contributions from work completed by my teammates.
+      Persona hypotheses and planned features will not
+      be presented as verified customer findings or
+      completed functionality.
+    </p>
+  </section>
+
+  <section>
+    <h2>6. User Stories and Acceptance Checks</h2>
+
+    <div class="story">
+      <h3>US-01 — Find the T-shirt Project</h3>
+
+      <p>
+        As a hiring manager, I want to find THE EDIT project
+        so that I can understand the applicant's research
+        and design skills.
+      </p>
+
+      <p>
+        <strong>Acceptance check:</strong> Starting from
+        the portfolio homepage, locate THE EDIT project
+        and open its repository within two clicks.
+      </p>
+    </div>
+
+    <div class="story">
+      <h3>US-02 — Understand Group Contributions</h3>
+
+      <p>
+        As a hiring manager, I want to understand the
+        applicant's individual contributions to CAMPUS LOOP
+        so that I can evaluate their teamwork and
+        business analysis skills.
+      </p>
+
+      <p>
+        <strong>Acceptance check:</strong> Using a phone,
+        locate the group project, identify at least two
+        individual contributions, and open the supporting
+        contribution documentation.
+      </p>
+    </div>
+
+    <div class="story">
+      <h3>US-03 — Access the Resume</h3>
+
+      <p>
+        As a recruiter, I want to access the applicant's
+        resume so that I can review their qualifications.
+      </p>
+
+      <p>
+        <strong>Acceptance check:</strong> Open the resume
+        from the navigation menu and confirm that the
+        correct PDF is readable and downloadable.
+      </p>
+    </div>
+
+    <div class="story">
+      <h3>US-04 — Find Professional Profiles</h3>
+
+      <p>
+        As a recruiter, I want to access the applicant's
+        GitHub and LinkedIn profiles so that I can
+        verify their professional background.
+      </p>
+
+      <p>
+        <strong>Acceptance check:</strong> Open both profile
+        links in a browser and confirm that they lead to
+        the correct accounts.
+      </p>
+    </div>
+
+    <div class="story">
+      <h3>US-05 — Access Project Repositories</h3>
+
+      <p>
+        As a technical reviewer, I want to access the
+        project repositories so that I can examine
+        the applicant's work and documentation.
+      </p>
+
+      <p>
+        <strong>Acceptance check:</strong> Open the T-shirt,
+        group, and personal portfolio repository links
+        and confirm that all three lead to the correct
+        repositories.
+      </p>
+    </div>
+
+    <p class="status">
+      <strong>Testing status:</strong> These are planned
+      acceptance checks. Final implementation testing
+      has not been completed.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Required Portfolio Resources</h2>
+
+    <ul>
+      <li>
+        <a href="Resume.pdf">My public resume (PDF)</a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create">
+          My GitHub profile
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.linkedin.com/in/ghazia-javed-57a8023aa">
+          My LinkedIn profile
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+          T-shirt project repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business">
+          Group project repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio">
+          Personal portfolio repository
+        </a>
+      </li>
+
+      <li>
+        <a href="index.html">Existing documentation website</a>
+      </li>
+
+      <li>
+        <a href="research.html">Career research record</a>
+      </li>
+    </ul>
+
+    <p>
+      My private career reflection will remain in Canvas
+      and will not be published on this website.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. React Documentary — Reusable Components</h2>
+
+    <p>
+      One concept from the React documentary that I want
+      to apply to my personal portfolio is reusable
+      components. The documentary explains how organizing
+      a website into smaller components makes development,
+      testing, and maintenance easier.
+    </p>
+
+    <p>
+      For my portfolio, I plan to create a reusable
+      ProjectCard component for both THE EDIT and
+      CAMPUS LOOP. Each project card will have a different
+      title, description, image, individual contribution,
+      and repository link, but both will follow the
+      same design.
+    </p>
+
+    <p>
+      This will help me maintain a consistent website
+      without repeating the same code for each project.
+      If I need to change the design, I can update the
+      reusable component rather than editing each
+      project card separately.
+    </p>
+
+    <div class="wireframe">
+
+      <div class="mock-block">
+        <strong>ProjectCard Component</strong><br>
+        Title | Image | Description | Contribution | Link
+      </div>
+
+      <p>One component reused for two projects</p>
+
+      <div class="mock-projects">
+        <div class="mock-card">
+          <strong>THE EDIT</strong><br>
+          Research and Design
+        </div>
+
+        <div class="mock-card">
+          <strong>CAMPUS LOOP</strong><br>
+          Research and Teamwork
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      <strong>Source:</strong>
+      <a href="https://www.youtube.com/watch?v=8pDqJVdNa44">
+        React Documentary
+      </a>,
+      approximately 41:04–41:31 and 55:56–56:30.
+    </p>
+
+    <p>
+      The component illustration above is a planning
+      example. The React component has not been
+      implemented yet.
+    </p>
+  </section>
+
+  <section>
+    <h2>9. Accessibility, Testing and Privacy Plan</h2>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Check</th>
+            <th scope="col">Testing Method</th>
+            <th scope="col">Success Criteria</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Keyboard accessibility</td>
+            <td>Navigate with Tab, Shift+Tab, and Enter.</td>
+            <td>
+              All interactive links can be reached and
+              activated, with visible keyboard focus.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Phone and responsive design</td>
+            <td>
+              Use Chrome DevTools and a physical phone.
+            </td>
+            <td>
+              Project cards and navigation remain readable
+              without page-level horizontal scrolling.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Link verification</td>
+            <td>Open all required resource links.</td>
+            <td>
+              Each link leads to the intended profile,
+              repository, document, or website.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Accessibility</td>
+            <td>
+              Review headings, image alternative text,
+              link labels, and color contrast.
+            </td>
+            <td>
+              Content is readable and understandable
+              for different users.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Privacy</td>
+            <td>
+              Review public pages, PDF files, and
+              repository contents before publishing.
+            </td>
+            <td>
+              No private reflection, personal phone
+              number, private email address, passwords,
+              or other unnecessary sensitive information.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Privacy Protection</h3>
+
+    <p>
+      I created a separate public version of my resume
+      that removes my personal phone number and private
+      email address. My original resume will remain
+      private for job applications.
+    </p>
+
+    <p>
+      I will not upload private career reflections,
+      login credentials, API keys, student identification
+      numbers, or other sensitive information to
+      my public GitHub repository.
+    </p>
+
+    <p>
+      I will review files before committing them because
+      public GitHub commit history may retain information
+      even after it is removed from a webpage.
+    </p>
+  </section>
+
+  <section>
+    <h2>10. Measurement Plan</h2>
+
+    <p>
+      <strong>What I want to measure:</strong>
+      Mobile website performance.
+    </p>
+
+    <p>
+      <strong>Tool:</strong> Google Lighthouse through
+      Chrome DevTools.
+    </p>
+
+    <p>
+      <strong>Target:</strong> A mobile performance
+      score of at least 90.
+    </p>
+
+    <h3>Planned Measurement Process</h3>
+
+    <ol>
+      <li>Open the completed portfolio in Google Chrome.</li>
+      <li>Open Chrome DevTools and select Lighthouse.</li>
+      <li>Select mobile testing and the performance category.</li>
+      <li>Run the performance report.</li>
+      <li>Record the score and any identified improvements.</li>
+      <li>Make necessary changes and repeat the measurement.</li>
+    </ol>
+
+    <p>
+      This measurement is important because hiring managers
+      may access my portfolio using mobile devices.
+      A faster website can help them find evidence
+      without unnecessary delays.
+    </p>
+
+    <p class="status">
+      <strong>Status:</strong> Measurement planned.
+      No performance score is being claimed at this
+      checkpoint.
+    </p>
+  </section>
+
+  <section>
+    <h2>11. AI Assistance and Decision Record</h2>
+
+    <p>
+      I used ChatGPT to review my career research,
+      organize my project plan, compare alternatives,
+      and develop measurable acceptance checks before
+      generating implementation code.
+    </p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Planning Decision</th>
+            <th scope="col">AI Assistance</th>
+            <th scope="col">My Decision and Reason</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Career direction</td>
+            <td>
+              Reviewed connections between my career
+              research and portfolio skills.
+            </td>
+            <td>
+              Selected Business Analyst Intern because
+              it matches my career interests.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Portfolio layout</td>
+            <td>
+              Compared project-first and career-first
+              approaches.
+            </td>
+            <td>
+              Selected Layout A because hiring managers
+              should find project evidence quickly.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Framework</td>
+            <td>Compared Next.js and SvelteKit.</td>
+            <td>
+              Selected Next.js to explore React and
+              reusable components.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Project stories</td>
+            <td>
+              Suggested ways to organize project
+              descriptions and evidence.
+            </td>
+            <td>
+              Focus on THE EDIT and CAMPUS LOOP and
+              distinguish my individual contributions.
+            </td>
+          </tr>
+
+          <tr>
+            <td>User stories</td>
+            <td>
+              Suggested five user stories and
+              acceptance checks.
+            </td>
+            <td>
+              Use specific, observable checks and
+              request classmate feedback.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Resume privacy</td>
+            <td>
+              Identified unnecessary personal contact
+              information in my original resume.
+            </td>
+            <td>
+              Selected a separate public resume without
+              personal phone and email information.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Testing and measurement</td>
+            <td>
+              Suggested keyboard, mobile, privacy,
+              and performance checks.
+            </td>
+            <td>
+              Include these in the plan and test
+              the completed portfolio later.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Reviewing and Revising AI Suggestions</h3>
+
+    <p>
+      AI suggestions were reviewed during the planning
+      conversation before generating this documentation page.
+      I corrected my Burlington employment dates,
+      updated my graduation date to Fall 2027,
+      provided my actual LinkedIn profile, and selected
+      the information appropriate for my public resume.
+    </p>
+
+    <p>
+      These corrections demonstrate why AI-generated
+      information must be reviewed instead of
+      automatically accepted.
+    </p>
+
+    <p>
+      Before implementing the final portfolio, I will
+      verify AI-generated code, resource links,
+      accessibility, and project descriptions against
+      my actual work and requirements.
+    </p>
+  </section>
+
+  <section>
+    <h2>12. Implementation Roadmap</h2>
+
+    <ol>
+      <li>
+        Complete the portfolio plan and layout comparison.
+      </li>
+
+      <li>
+        Collect project screenshots, contribution evidence,
+        resume, and professional profile links.
+      </li>
+
+      <li>
+        Request peer feedback and revise the plan.
+      </li>
+
+      <li>
+        Create the planned portfolio structure and
+        reusable React components.
+      </li>
+
+      <li>
+        Add both project stories and supporting evidence.
+      </li>
+
+      <li>
+        Perform keyboard, mobile, privacy, link,
+        and performance checks.
+      </li>
+
+      <li>
+        Document results, fix identified problems,
+        and verify the final website.
+      </li>
+    </ol>
+  </section>
+
+  <section id="peer-review">
+    <h2>13. Peer Feedback and Revision Record</h2>
+
+    <p class="status">
+      <strong>Current status:</strong>
+      Initial plan prepared. Plan-specific peer review
+      has not yet been completed.
+    </p>
+
+    <p>
+      A classmate will review my portfolio plan and
+      select one user story to explain in their
+      own words, including how they would test it.
+    </p>
+
+    <p>
+      I will review the feedback with my AI assistant
+      and decide whether to fix, investigate, save
+      for later, or decline each suggestion.
+      I will explain the reason for my decision.
+    </p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Review Requirement</th>
+            <th scope="col">Record</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Reviewer</td>
+            <td>Pending</td>
+          </tr>
+
+          <tr>
+            <td>GitHub issue</td>
+            <td>To be created</td>
+          </tr>
+
+          <tr>
+            <td>User story reviewed</td>
+            <td>Pending reviewer response</td>
+          </tr>
+
+          <tr>
+            <td>Reviewer explanation and test</td>
+            <td>Pending reviewer response</td>
+          </tr>
+
+          <tr>
+            <td>Feedback received</td>
+            <td>Pending</td>
+          </tr>
+
+          <tr>
+            <td>Decision and reason</td>
+            <td>Pending feedback</td>
+          </tr>
+
+          <tr>
+            <td>Plan revision</td>
+            <td>Pending</td>
+          </tr>
+
+          <tr>
+            <td>Revision commit or pull request</td>
+            <td>Pending</td>
+          </tr>
+
+          <tr>
+            <td>Reviewer retry request</td>
+            <td>Not yet requested</td>
+          </tr>
+
+          <tr>
+            <td>Final verification</td>
+            <td>Pending</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/issues">
+        View portfolio GitHub issues
+      </a>
+    </p>
+
+    <p>
+      After receiving feedback, I will update this
+      section with the actual issue number, reviewer
+      comments, revision decisions, and commit links.
+      I will request a reviewer retry before closing
+      the issue.
+    </p>
+
+    <p>
+      If reviewer confirmation remains pending near the
+      deadline, I will document the request and contact
+      Professor Williams.
+    </p>
+  </section>
+
+  <section>
+    <h2>14. Plan Checkpoint Summary</h2>
+
+    <p>
+      My portfolio will use a project-first layout
+      to demonstrate my research, problem-solving,
+      documentation, and teamwork skills to hiring
+      managers.
+    </p>
+
+    <p>
+      This plan defines the intended audience,
+      design direction, development tools, project
+      evidence, user stories, testing methods,
+      privacy protections, and measurement goals
+      before implementation.
+    </p>
+
+    <p>
+      The next step is to obtain classmate feedback,
+      revise the plan, and verify the revisions.
+      Planned work will not be presented as
+      completed or tested work.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Ghazia Javed | IS117 Personal Portfolio | Fall 2026</p>
+
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="research.html">Research</a> |
+    <a href="plan.html">Plan</a> |
+    <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio">
+      Repository
+    </a>
+  </p>
+</footer>
+
+</body>
+</html>
