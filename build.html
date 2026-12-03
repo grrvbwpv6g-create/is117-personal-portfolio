@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build A/B | Ghazia Javed</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #243247;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #172b4d;
+      color: white;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    nav {
+      background: #233c60;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 28px;
+      margin-bottom: 24px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px #0000000d;
+    }
+
+    h2, h3 {
+      color: #172b4d;
+    }
+
+    h2 {
+      border-bottom: 2px solid #dce5ef;
+      padding-bottom: 10px;
+    }
+
+    a {
+      color: #175cb1;
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #b36b00;
+      outline-offset: 4px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #f7f9fc;
+      border: 1px solid #dce5ef;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #175cb1;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .note {
+      background: #edf3fa;
+      border-left: 4px solid #175cb1;
+      padding: 15px;
+    }
+
+    .pending {
+      color: #805500;
+      font-weight: bold;
+    }
+
+    .passed {
+      color: #217346;
+      font-weight: bold;
+    }
+
+    .table-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #dce5ef;
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #172b4d;
+      color: white;
+    }
+
+    pre {
+      background: #edf3fa;
+      padding: 18px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #526174;
+    }
+
+    @media (max-width: 650px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 18px;
+      }
+
+      main {
+        padding: 0 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Personal Portfolio — Build A/B</h1>
+  <p>Ghazia Javed | Information Systems</p>
+  <p>IS117-007 | Fall 2026</p>
+  <p>December 3, 2026</p>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="research.html">Research</a>
+  <a href="plan.html">Plan</a>
+  <a href="build.html" aria-current="page">Build A/B</a>
+  <a href="Resume.pdf">Résumé</a>
+</nav>
+
+<main>
+
+  <section>
+    <h2>1. Project Goal</h2>
+
+    <p>
+      My portfolio is designed for hiring managers and
+      internship recruiters looking for Information
+      Systems students interested in business analysis.
+    </p>
+
+    <p>
+      I developed two layouts to compare how easily a
+      reader can find my project evidence, individual
+      contributions, résumé, and professional profiles.
+    </p>
+
+    <p>
+      <a href="plan.html">View my original portfolio plan</a>
+    </p>
+  </section>
+
+  <section>
+    <h2>2. Portfolio Versions</h2>
+
+    <div class="grid">
+
+      <article class="project-card">
+        <h3>Version A — Project-First</h3>
+
+        <p>
+          This layout introduces my featured projects
+          immediately after the main introduction.
+          Skills, experience, and résumé follow.
+        </p>
+
+        <p>
+          The goal is to help hiring managers find
+          evidence of my work quickly.
+        </p>
+
+        <a class="button" href="portfolio/version-a/">
+          Open Version A
+        </a>
+      </article>
+
+      <article class="project-card">
+        <h3>Version B — Career-First</h3>
+
+        <p>
+          This layout introduces my education, career
+          interests, professional experience, and résumé
+          before presenting my featured projects.
+        </p>
+
+        <p>
+          The goal is to help readers understand my
+          professional background first.
+        </p>
+
+        <a class="button" href="portfolio/version-b/">
+          Open Version B
+        </a>
+      </article>
+
+    </div>
+
+    <p class="note">
+      Both versions use the same project information,
+      professional resources, and visual identity.
+      The main difference is the organization and
+      presentation of the content.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Implementation and Project Evidence</h2>
+
+    <h3>Completed Implementation</h3>
+
+    <ul>
+      <li>Two portfolio layouts using Next.js and React.</li>
+      <li>Reusable ProjectCard component.</li>
+      <li>Responsive CSS design.</li>
+      <li>THE EDIT and CAMPUS LOOP case studies.</li>
+      <li>Individual contribution documentation.</li>
+      <li>Résumé, LinkedIn, GitHub, and repository links.</li>
+      <li>Successful static production build.</li>
+    </ul>
+
+    <h3>Remaining Work</h3>
+
+    <ul>
+      <li>Verify the published GitHub Pages versions.</li>
+      <li>Complete desktop and mobile testing.</li>
+      <li>Collect classmate feedback.</li>
+      <li>Evaluate feedback and document revision decisions.</li>
+      <li>Select the final preferred layout.</li>
+    </ul>
+
+    <h3>Project Resources</h3>
+
+    <ul>
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+          THE EDIT Repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business">
+          CAMPUS LOOP Repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business/blob/main/ghazia-member-2-contribution.md">
+          My Individual Group Contribution
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio">
+          Personal Portfolio Repository
+        </a>
+      </li>
+
+      <li><a href="Resume.pdf">Public Résumé Draft</a></li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create">
+          GitHub Profile
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.linkedin.com/in/ghazia-javed-57a8023aa">
+          LinkedIn Profile
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Development Setup</h2>
+
+    <p>
+      The portfolio uses Next.js, React, JavaScript,
+      HTML, and CSS. Development takes place in
+      GitHub Codespaces.
+    </p>
+
+    <h3>Run Locally</h3>
+
+    <pre>cd portfolio-app
+npm ci
+npm run dev</pre>
+
+    <p>
+      Open the forwarded development server at
+      /is117-personal-portfolio/portfolio/.
+    </p>
+
+    <h3>Production Build</h3>
+
+    <pre>npm run build</pre>
+
+    <p>
+      Next.js generates static website files in
+      the out directory. These files are copied
+      into the repository's portfolio directory
+      for GitHub Pages hosting.
+    </p>
+
+    <h3>Build Verification</h3>
+
+    <p>
+      <strong>Date:</strong> December 3, 2026
+    </p>
+
+    <p>
+      <strong>Result:</strong>
+      <span class="passed">Passed</span>
+    </p>
+
+    <p>
+      The initial production build failed because
+      package.json specified CommonJS while the
+      React components used ES Modules.
+    </p>
+
+    <p>
+      I reviewed the error log with ChatGPT and
+      corrected the configuration using:
+    </p>
+
+    <pre>npm pkg set type=module
+npm run build</pre>
+
+    <p>
+      The subsequent build compiled successfully
+      and generated static pages for both versions.
+      This confirms compilation, but does not replace
+      browser and usability testing.
+    </p>
+  </section>
+
+  <section>
+    <h2>5. A/B Acceptance Checks</h2>
+
+    <p>
+      The same acceptance checks from my portfolio
+      plan will be performed on both versions.
+    </p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Acceptance Check</th>
+            <th scope="col">Version A</th>
+            <th scope="col">Version B</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>US-01: Find THE EDIT and open its repository within two clicks.</td>
+            <td class="pending">Pending</td>
+            <td class="pending">Pending</td>
+          </tr>
+
+          <tr>
+            <td>US-02: Find CAMPUS LOOP, identify two individual contributions, and open supporting evidence on a phone.</td>
+            <td class="pending">Pending</td>
+            <td class="pending">Pending</td>
+          </tr>
+
+          <tr>
+            <td>US-03: Open and download the correct résumé PDF.</td>
+            <td class="pending">Pending</td>
+            <td class="pending">Pending</td>
+          </tr>
+
+          <tr>
+            <td>US-04: Open the correct LinkedIn and GitHub profiles.</td>
+            <td class="pending">Pending</td>
+            <td class="pending">Pending</td>
+          </tr>
+
+          <tr>
+            <td>US-05: Open all three project repositories.</td>
+            <td class="pending">Pending</td>
+            <td class="pending">Pending</td>
+          </tr>
+
+          <tr>
+            <td>Mobile readability without horizontal scrolling.</td>
+            <td class="pending">Pending</td>
+            <td class="pending">Pending</td>
+          </tr>
+
+          <tr>
+            <td>Keyboard navigation and visible focus.</td>
+            <td class="pending">Pending</td>
+            <td class="pending">Pending</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note">
+      The results will be updated after actual testing.
+      No unperformed checks are marked as passed.
+    </p>
+  </section>
+
+  <section>
+    <h2>6. Classmate Review and Feedback</h2>
+
+    <p>
+      <strong>Review status:</strong>
+      <span class="pending">Pending</span>
+    </p>
+
+    <p>
+      A classmate will independently review both
+      layouts without coaching and attempt to find
+      both projects, my individual contributions,
+      résumé, professional profiles, and code.
+    </p>
+
+    <p>
+      GitHub feedback, issue numbers, revision
+      decisions, and retesting results will be
+      recorded here.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Layout Comparison and Final Decision</h2>
+
+    <h3>Version A</h3>
+
+    <p>
+      Expected advantage: Project evidence is
+      presented near the beginning of the page.
+    </p>
+
+    <h3>Version B</h3>
+
+    <p>
+      Expected advantage: Education, experience,
+      and professional qualifications receive
+      more immediate attention.
+    </p>
+
+    <h3>Preliminary Preference</h3>
+
+    <p>
+      My original plan favors Version A because
+      my target audience needs to find evidence
+      of my skills and individual contributions.
+    </p>
+
+    <p>
+      My final decision will be based on the
+      completed acceptance checks and classmate
+      feedback.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. My Contributions and AI Assistance</h2>
+
+    <h3>My Contributions</h3>
+
+    <p>
+      I selected my target audience, compared
+      portfolio layouts, chose the visual direction,
+      and documented my project contributions.
+      I set up the development environment,
+      added the implementation files, and ran
+      the production build.
+    </p>
+
+    <h3>AI Assistance</h3>
+
+    <p>
+      I used ChatGPT to assist with Next.js
+      configuration, React components, CSS,
+      implementation instructions, and debugging.
+      ChatGPT also helped organize this Build A/B
+      documentation.
+    </p>
+
+    <p>
+      I am responsible for reviewing the generated
+      code, verifying the project information,
+      performing acceptance checks, evaluating
+      peer feedback, and making the final decision.
+    </p>
+
+    <p>
+      My private career reflection remains in Canvas.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  Ghazia Javed | IS117 Personal Portfolio | Fall 2026
+</footer>
+
+</body>
+</html>

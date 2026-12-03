@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: #243247;
+  line-height: 1.7;
+}
+
+header {
+  background: #172b4d;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 42px;
+  margin: 0 0 10px;
+}
+
+header p {
+  margin: 8px 0;
+}
+
+nav {
+  background: #233c60;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 18px;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: white;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px #0000000d;
+}
+
+h2,
+h3 {
+  color: #172b4d;
+}
+
+h2 {
+  border-bottom: 2px solid #dce5ef;
+  padding-bottom: 12px;
+}
+
+a {
+  color: #175cb1;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 3px solid #b36b00;
+  outline-offset: 4px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.career-first .project-grid {
+  grid-template-columns: 1fr;
+}
+
+.project-card {
+  background: #f7f9fc;
+  border: 1px solid #dce5ef;
+  border-radius: 10px;
+  padding: 24px;
+  min-width: 0;
+}
+
+.project-card h3 {
+  margin-top: 12px;
+  font-size: 25px;
+}
+
+.button {
+  display: inline-block;
+  background: #175cb1;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 5px 5px 5px 0;
+}
+
+.button:hover {
+  background: #172b4d;
+}
+
+.status {
+  display: inline-block;
+  background: #e5ebf4;
+  color: #172b4d;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.note {
+  background: #edf3fa;
+  border-left: 4px solid #175cb1;
+  padding: 16px;
+  margin: 18px 0;
+}
+
+footer {
+  background: #172b4d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer a {
+  color: white;
+}
+
+@media (max-width: 650px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  header h1 {
+    font-size: 30px;
+  }
+
+  header {
+    padding: 35px 15px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  main {
+    padding: 0 12px;
+  }
+
+  nav {
+    gap: 14px;
+  }
+}
