@@ -102,13 +102,13 @@
       padding: 15px;
     }
 
-    .pending {
-      color: #805500;
+    .passed {
+      color: #217346;
       font-weight: bold;
     }
 
-    .passed {
-      color: #217346;
+    .pending {
+      color: #805500;
       font-weight: bold;
     }
 
@@ -210,15 +210,17 @@
         <h3>Version A — Project-First</h3>
 
         <p>
-          This layout introduces my featured projects
-          immediately after the main introduction.
-          Skills, experience, and résumé follow.
+          This layout presents my featured projects
+          immediately after the introduction. Skills,
+          experience, and résumé follow.
         </p>
 
         <p>
-          The goal is to help hiring managers find
+          Its purpose is to help hiring managers find
           evidence of my work quickly.
         </p>
+
+        <p class="passed">Published and individually tested</p>
 
         <a class="button" href="portfolio/version-a/">
           Open Version A
@@ -235,9 +237,11 @@
         </p>
 
         <p>
-          The goal is to help readers understand my
+          Its purpose is to help readers understand my
           professional background first.
         </p>
+
+        <p class="passed">Published and individually tested</p>
 
         <a class="button" href="portfolio/version-b/">
           Open Version B
@@ -249,7 +253,7 @@
     <p class="note">
       Both versions use the same project information,
       professional resources, and visual identity.
-      The main difference is the organization and
+      Their main difference is the organization and
       presentation of the content.
     </p>
   </section>
@@ -260,23 +264,24 @@
     <h3>Completed Implementation</h3>
 
     <ul>
-      <li>Two portfolio layouts using Next.js and React.</li>
+      <li>Two working portfolio layouts using Next.js and React.</li>
       <li>Reusable ProjectCard component.</li>
       <li>Responsive CSS design.</li>
       <li>THE EDIT and CAMPUS LOOP case studies.</li>
       <li>Individual contribution documentation.</li>
       <li>Résumé, LinkedIn, GitHub, and repository links.</li>
       <li>Successful static production build.</li>
+      <li>Successful GitHub Pages deployment.</li>
+      <li>Individual desktop and mobile testing.</li>
     </ul>
 
     <h3>Remaining Work</h3>
 
     <ul>
-      <li>Verify the published GitHub Pages versions.</li>
-      <li>Complete desktop and mobile testing.</li>
-      <li>Collect classmate feedback.</li>
+      <li>Receive independent classmate feedback.</li>
       <li>Evaluate feedback and document revision decisions.</li>
-      <li>Select the final preferred layout.</li>
+      <li>Request retesting for any implemented improvements.</li>
+      <li>Confirm the final layout preference.</li>
     </ul>
 
     <h3>Project Resources</h3>
@@ -289,8 +294,20 @@
       </li>
 
       <li>
+        <a href="https://grrvbwpv6g-create.github.io/is117-brand-studio/">
+          THE EDIT Current Website
+        </a>
+      </li>
+
+      <li>
         <a href="https://github.com/mfnu906-ship-it/is117-group-business">
           CAMPUS LOOP Repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://mfnu906-ship-it.github.io/is117-group-business/research.html">
+          CAMPUS LOOP Current Research Website
         </a>
       </li>
 
@@ -306,7 +323,9 @@
         </a>
       </li>
 
-      <li><a href="Resume.pdf">Public Résumé Draft</a></li>
+      <li>
+        <a href="Resume.pdf">Public Résumé Draft</a>
+      </li>
 
       <li>
         <a href="https://github.com/grrvbwpv6g-create">
@@ -320,14 +339,20 @@
         </a>
       </li>
     </ul>
+
+    <p>
+      THE EDIT has a completed initial storefront.
+      CAMPUS LOOP remains in progress, but my individual
+      research contribution is documented and available.
+    </p>
   </section>
 
   <section>
-    <h2>4. Development Setup</h2>
+    <h2>4. Development Setup and Verification</h2>
 
     <p>
       The portfolio uses Next.js, React, JavaScript,
-      HTML, and CSS. Development takes place in
+      HTML, and CSS. Development took place in
       GitHub Codespaces.
     </p>
 
@@ -344,20 +369,20 @@ npm run dev</pre>
 
     <h3>Production Build</h3>
 
-    <pre>npm run build</pre>
+    <pre>npm run build
+mkdir -p ../portfolio
+cp -a out/. ../portfolio/
+touch ../.nojekyll</pre>
 
     <p>
-      Next.js generates static website files in
-      the out directory. These files are copied
-      into the repository's portfolio directory
-      for GitHub Pages hosting.
+      Next.js generates static website files in the
+      out directory. These files are copied into the
+      portfolio directory for GitHub Pages hosting.
     </p>
 
     <h3>Build Verification</h3>
 
-    <p>
-      <strong>Date:</strong> December 3, 2026
-    </p>
+    <p><strong>Date:</strong> December 3, 2026</p>
 
     <p>
       <strong>Result:</strong>
@@ -381,17 +406,40 @@ npm run build</pre>
     <p>
       The subsequent build compiled successfully
       and generated static pages for both versions.
-      This confirms compilation, but does not replace
-      browser and usability testing.
+    </p>
+
+    <h3>Deployment Evidence</h3>
+
+    <ul>
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/pull/6">
+          Pull Request #6 — Build and Compare Two Personal Portfolio Layouts
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/actions">
+          GitHub Actions — Successful Pages Deployment #24
+        </a>
+      </li>
+    </ul>
+
+    <p>
+      After deployment, I opened the Build A/B page
+      and both portfolio versions to confirm that
+      their content and design displayed correctly.
     </p>
   </section>
 
   <section>
-    <h2>5. A/B Acceptance Checks</h2>
+    <h2>5. A/B Acceptance Check Results</h2>
+
+    <p><strong>Testing date:</strong> December 3, 2026</p>
 
     <p>
-      The same acceptance checks from my portfolio
-      plan will be performed on both versions.
+      I performed the same acceptance checks on both
+      published layouts using my computer and phone.
+      Desktop testing was performed in Safari.
     </p>
 
     <div class="table-container">
@@ -407,107 +455,171 @@ npm run build</pre>
         <tbody>
           <tr>
             <td>US-01: Find THE EDIT and open its repository within two clicks.</td>
-            <td class="pending">Pending</td>
-            <td class="pending">Pending</td>
+            <td class="passed">Passed — 1 click</td>
+            <td class="passed">Passed — 2 clicks</td>
           </tr>
 
           <tr>
-            <td>US-02: Find CAMPUS LOOP, identify two individual contributions, and open supporting evidence on a phone.</td>
-            <td class="pending">Pending</td>
-            <td class="pending">Pending</td>
+            <td>US-02: Find CAMPUS LOOP, identify individual contributions, and open supporting evidence on a phone.</td>
+            <td class="passed">Passed</td>
+            <td class="passed">Passed</td>
           </tr>
 
           <tr>
             <td>US-03: Open and download the correct résumé PDF.</td>
-            <td class="pending">Pending</td>
-            <td class="pending">Pending</td>
+            <td class="passed">Passed</td>
+            <td class="passed">Passed</td>
           </tr>
 
           <tr>
             <td>US-04: Open the correct LinkedIn and GitHub profiles.</td>
-            <td class="pending">Pending</td>
-            <td class="pending">Pending</td>
+            <td class="passed">Passed</td>
+            <td class="passed">Passed</td>
           </tr>
 
           <tr>
             <td>US-05: Open all three project repositories.</td>
-            <td class="pending">Pending</td>
-            <td class="pending">Pending</td>
+            <td class="passed">Passed</td>
+            <td class="passed">Passed</td>
           </tr>
 
           <tr>
             <td>Mobile readability without horizontal scrolling.</td>
-            <td class="pending">Pending</td>
-            <td class="pending">Pending</td>
+            <td class="passed">Passed</td>
+            <td class="passed">Passed</td>
           </tr>
 
           <tr>
-            <td>Keyboard navigation and visible focus.</td>
-            <td class="pending">Pending</td>
-            <td class="pending">Pending</td>
+            <td>Basic keyboard navigation and visible focus.</td>
+            <td class="passed">Passed</td>
+            <td class="passed">Passed</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <p class="note">
-      The results will be updated after actual testing.
-      No unperformed checks are marked as passed.
+    <div class="note">
+      <strong>Individual testing results:</strong>
+      Version A passed 7 out of 7 checks.
+      Version B passed 7 out of 7 checks.
+    </div>
+
+    <p>
+      Both layouts met the individual acceptance checks.
+      Version A provided more immediate access to project
+      information. Version B required navigating to the
+      Projects section or scrolling farther down.
+    </p>
+
+    <p>
+      These results represent my own testing, not
+      independent classmate feedback or a comprehensive
+      accessibility audit.
     </p>
   </section>
 
   <section>
     <h2>6. Classmate Review and Feedback</h2>
 
+    <p><strong>Reviewer:</strong> Muniba Sarwar</p>
+
+    <p><strong>Request date:</strong> December 3, 2026</p>
+
     <p>
       <strong>Review status:</strong>
-      <span class="pending">Pending</span>
+      <span class="pending">Requested — awaiting feedback</span>
     </p>
 
     <p>
-      A classmate will independently review both
-      layouts without coaching and attempt to find
-      both projects, my individual contributions,
-      résumé, professional profiles, and code.
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/issues/7">
+        GitHub Issue #7 — Peer Review Request
+      </a>
     </p>
 
     <p>
-      GitHub feedback, issue numbers, revision
-      decisions, and retesting results will be
-      recorded here.
+      I requested that my classmate independently test
+      both layouts without coaching. The request includes
+      finding both projects, identifying my contributions,
+      opening my résumé and professional profiles,
+      accessing repositories, and checking mobile
+      readability and keyboard navigation.
+    </p>
+
+    <p>
+      Peer feedback, revision decisions, and retesting
+      results will be recorded when received.
+      The issue remains open.
     </p>
   </section>
 
   <section>
-    <h2>7. Layout Comparison and Final Decision</h2>
+    <h2>7. Layout Comparison and Decision</h2>
 
-    <h3>Version A</h3>
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Criteria</th>
+            <th scope="col">Version A</th>
+            <th scope="col">Version B</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Primary focus</td>
+            <td>Project evidence</td>
+            <td>Professional background</td>
+          </tr>
+
+          <tr>
+            <td>THE EDIT repository access</td>
+            <td>1 click</td>
+            <td>2 clicks using navigation</td>
+          </tr>
+
+          <tr>
+            <td>Project presentation</td>
+            <td>Featured projects appear first</td>
+            <td>Projects follow education and skills</td>
+          </tr>
+
+          <tr>
+            <td>Résumé accessibility</td>
+            <td>Accessible through navigation</td>
+            <td>Accessible through navigation</td>
+          </tr>
+
+          <tr>
+            <td>Individual acceptance checks</td>
+            <td>7/7 passed</td>
+            <td>7/7 passed</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Current Preference — Version A</h3>
 
     <p>
-      Expected advantage: Project evidence is
-      presented near the beginning of the page.
+      Based on my original plan and individual testing,
+      Version A is my current preferred layout.
+      It presents project evidence and individual
+      contributions immediately, which supports my goal
+      of demonstrating business analysis, research,
+      problem-solving, and teamwork skills to recruiters.
     </p>
 
-    <h3>Version B</h3>
-
     <p>
-      Expected advantage: Education, experience,
-      and professional qualifications receive
-      more immediate attention.
-    </p>
-
-    <h3>Preliminary Preference</h3>
-
-    <p>
-      My original plan favors Version A because
-      my target audience needs to find evidence
-      of my skills and individual contributions.
+      Version B is also functional and may be useful
+      for readers who prefer to review professional
+      qualifications first.
     </p>
 
     <p>
-      My final decision will be based on the
-      completed acceptance checks and classmate
-      feedback.
+      My preference remains subject to independent
+      classmate feedback. Both versions will remain
+      available for comparison.
     </p>
   </section>
 
@@ -517,29 +629,41 @@ npm run build</pre>
     <h3>My Contributions</h3>
 
     <p>
-      I selected my target audience, compared
-      portfolio layouts, chose the visual direction,
-      and documented my project contributions.
-      I set up the development environment,
-      added the implementation files, and ran
-      the production build.
+      I selected my target audience, compared portfolio
+      layouts, chose the visual direction, and documented
+      my project contributions. I set up the development
+      environment, added the implementation files,
+      ran the production build, published both layouts,
+      and performed individual acceptance testing.
     </p>
 
     <h3>AI Assistance</h3>
 
     <p>
-      I used ChatGPT to assist with Next.js
-      configuration, React components, CSS,
+      I used ChatGPT to assist with Next.js configuration,
+      React components, CSS, content organization,
       implementation instructions, and debugging.
-      ChatGPT also helped organize this Build A/B
-      documentation.
+      ChatGPT also helped organize this Build A/B record.
+    </p>
+
+    <h3>Understanding and Verification</h3>
+
+    <p>
+      The reusable ProjectCard component displays
+      different project information using the same
+      structure. The Portfolio component controls the
+      order of the sections based on the selected version.
+      This allows both layouts to share the same content
+      without maintaining two separate copies.
     </p>
 
     <p>
-      I am responsible for reviewing the generated
-      code, verifying the project information,
-      performing acceptance checks, evaluating
-      peer feedback, and making the final decision.
+      I verified the implementation by running the
+      production build, reviewing and correcting the
+      module configuration error, opening the published
+      pages, and testing the project links, résumé,
+      professional profiles, mobile layout, and basic
+      keyboard navigation.
     </p>
 
     <p>
