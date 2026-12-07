@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Improve | Ghazia Javed</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #243247;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #172b4d;
+      color: white;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    nav {
+      background: #233c60;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 28px;
+      margin-bottom: 24px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px #0000000d;
+    }
+
+    h2, h3 {
+      color: #172b4d;
+    }
+
+    h2 {
+      border-bottom: 2px solid #dce5ef;
+      padding-bottom: 10px;
+    }
+
+    a {
+      color: #175cb1;
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #b36b00;
+      outline-offset: 4px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #175cb1;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f7f9fc;
+      border: 1px solid #dce5ef;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .note {
+      background: #edf3fa;
+      border-left: 4px solid #175cb1;
+      padding: 15px;
+    }
+
+    .passed {
+      color: #217346;
+      font-weight: bold;
+    }
+
+    .pending {
+      color: #805500;
+      font-weight: bold;
+    }
+
+    .table-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #dce5ef;
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #172b4d;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #526174;
+    }
+
+    @media (max-width: 650px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 18px;
+      }
+
+      main {
+        padding: 0 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Personal Portfolio — Improve</h1>
+  <p>Ghazia Javed | Information Systems</p>
+  <p>IS117-007 | Fall 2026</p>
+  <p>December 7, 2026</p>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="research.html">Research</a>
+  <a href="plan.html">Plan</a>
+  <a href="build.html">Build A/B</a>
+  <a href="improve.html" aria-current="page">Improve</a>
+  <a href="Resume.pdf">Résumé</a>
+</nav>
+
+<main>
+
+  <section id="improve">
+    <h2>1. Improvement Overview</h2>
+
+    <p>
+      My portfolio is designed for hiring managers
+      and internship recruiters looking for
+      Information Systems students interested in
+      business analysis.
+    </p>
+
+    <p>
+      The goal of this checkpoint is to improve
+      the visibility of my project evidence and
+      individual contributions based on classmate
+      feedback.
+    </p>
+
+    <p>
+      <strong>Target role:</strong> Business Analyst
+    </p>
+
+    <a href="build.html">View Original Build A/B Record</a>
+  </section>
+
+  <section>
+    <h2>2. Live Portfolio Versions</h2>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Version A — Project-First</h3>
+
+        <p class="passed">Selected Final Layout</p>
+
+        <p>
+          Presents project case studies and
+          supporting evidence before professional
+          background information.
+        </p>
+
+        <a class="button" href="portfolio/version-a/">
+          Open Version A
+        </a>
+      </article>
+
+      <article class="card">
+        <h3>Version B — Career-First</h3>
+
+        <p>Alternative Layout</p>
+
+        <p>
+          Presents education, professional skills,
+          and experience before project case studies.
+        </p>
+
+        <a class="button" href="portfolio/version-b/">
+          Open Version B
+        </a>
+      </article>
+
+    </div>
+
+    <p>
+      Both versions remain published and available
+      for comparison.
+    </p>
+
+    <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio">
+      Personal Portfolio Repository
+    </a>
+  </section>
+
+  <section>
+    <h2>3. Classmate Review</h2>
+
+    <p><strong>Reviewer:</strong> Muniba Sarwar</p>
+    <p><strong>GitHub:</strong> mfnu906-ship-it</p>
+    <p><strong>Review date:</strong> December 7, 2026</p>
+
+    <h3>Review Task</h3>
+
+    <ul>
+      <li>Identify my target career role.</li>
+      <li>Find THE EDIT and CAMPUS LOOP case studies.</li>
+      <li>Identify my individual contributions.</li>
+      <li>Open my résumé.</li>
+      <li>Find my LinkedIn and GitHub profiles.</li>
+      <li>Find all three project repositories.</li>
+    </ul>
+
+    <h3>Feedback Received</h3>
+
+    <p>
+      Muniba recommended Version A because it
+      presents my project information and supporting
+      evidence earlier in the portfolio.
+    </p>
+
+    <p>
+      She suggested keeping project, repository,
+      and individual contribution links easy to
+      notice and verifying their destinations.
+    </p>
+
+    <p>
+      Her initial review confirmed that the required
+      resources were present in the portfolio.
+      Independent live browser, résumé download,
+      and mobile interaction checks were not
+      confirmed during that review.
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/issues/7">
+        GitHub Issue #7 — Peer Review
+      </a>
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/issues/7#issuecomment-7492127926">
+        Read Original Improve Feedback
+      </a>
+    </p>
+  </section>
+
+  <section>
+    <h2>4. Feedback Evaluation and Decisions</h2>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Feedback</th>
+            <th scope="col">Decision</th>
+            <th scope="col">Reason</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Select Version A.</td>
+            <td>Accepted</td>
+            <td>
+              Project-first organization helps
+              hiring managers locate evidence quickly.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Improve evidence link visibility.</td>
+            <td>Implemented</td>
+            <td>
+              Prominent buttons reduce unnecessary
+              scrolling and improve discoverability.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Verify résumé and repository links.</td>
+            <td>Accepted</td>
+            <td>
+              Hiring managers need reliable access
+              to professional resources.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Independent browser checks.</td>
+            <td>Further verification needed</td>
+            <td>
+              The reviewer confirmed the improvement,
+              but did not report every individual
+              browser check.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      I decided not to redesign the entire portfolio
+      because the existing layout already supported
+      my target audience. Instead, I focused on a
+      specific improvement to project findability.
+    </p>
+  </section>
+
+  <section>
+    <h2>5. Meaningful Improvement</h2>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Before</h3>
+
+        <ul>
+          <li>
+            Project website and repository links
+            appeared at the bottom of each case study.
+          </li>
+
+          <li>
+            Individual contribution evidence
+            appeared as an ordinary text link.
+          </li>
+
+          <li>
+            Readers needed to scroll through the
+            project information to find the evidence.
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>After</h3>
+
+        <ul>
+          <li>Added Quick Access to Project Evidence.</li>
+
+          <li>
+            Moved evidence links near each project title.
+          </li>
+
+          <li>
+            Converted individual contribution links
+            into prominent blue buttons.
+          </li>
+
+          <li>
+            Added clearer project-specific link labels.
+          </li>
+        </ul>
+      </article>
+
+    </div>
+
+    <p>
+      I updated the reusable React ProjectCard
+      component. This allowed both portfolio
+      versions to benefit from the improvement
+      without duplicating the implementation.
+    </p>
+
+    <h3>Implementation Evidence</h3>
+
+    <ul>
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/commit/120125a">
+          Implementation Commit — 120125a
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/pull/8">
+          Pull Request #8 — Improve Portfolio
+          Project Evidence Visibility
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/blob/main/portfolio-app/components/ProjectCard.js">
+          Updated React Component
+        </a>
+      </li>
+    </ul>
+
+    <p class="passed">
+      Improvement implemented, merged, and deployed.
+    </p>
+  </section>
+
+  <section>
+    <h2>6. Verification and Testing</h2>
+
+    <p><strong>Implementation date:</strong> December 7, 2026</p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Verification Check</th>
+            <th scope="col">Result</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Next.js production build</td>
+            <td class="passed">Passed</td>
+          </tr>
+
+          <tr>
+            <td>Both portfolio versions generated</td>
+            <td class="passed">Passed</td>
+          </tr>
+
+          <tr>
+            <td>GitHub Pages deployment</td>
+            <td class="passed">Passed</td>
+          </tr>
+
+          <tr>
+            <td>Updated evidence buttons in generated files</td>
+            <td class="passed">Confirmed</td>
+          </tr>
+
+          <tr>
+            <td>Résumé and professional profile links present</td>
+            <td class="passed">Confirmed</td>
+          </tr>
+
+          <tr>
+            <td>All three repository links present</td>
+            <td class="passed">Confirmed</td>
+          </tr>
+
+          <tr>
+            <td>Previous individual desktop and mobile testing</td>
+            <td class="passed">Completed before improvement</td>
+          </tr>
+
+          <tr>
+            <td>Post-improvement individual browser testing</td>
+            <td class="pending">Final verification needed</td>
+          </tr>
+
+          <tr>
+            <td>Classmate retry of evidence visibility</td>
+            <td class="passed">Improvement confirmed</td>
+          </tr>
+
+          <tr>
+            <td>Full independent live browser checklist</td>
+            <td class="pending">Not fully confirmed</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/actions/runs/47895116277">
+        Successful GitHub Pages Deployment
+      </a>
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Classmate Retry and Results</h2>
+
+    <p><strong>Reviewer:</strong> Muniba Sarwar</p>
+
+    <p><strong>Retry date:</strong> December 7, 2026</p>
+
+    <p class="passed">
+      Reviewer confirmed the improvement.
+    </p>
+
+    <p>
+      After publishing the updated portfolio,
+      I asked Muniba to repeat the navigation
+      task and evaluate the changes.
+    </p>
+
+    <blockquote class="note">
+      The project website, repository, and individual
+      contribution buttons are easier to notice
+      and find.
+    </blockquote>
+
+    <p>
+      Muniba also confirmed that she appreciated
+      having both versions available and continued
+      to prefer Version A because the project
+      information was easy to see.
+    </p>
+
+    <p>
+      Her feedback supports my decision to improve
+      the placement and appearance of the project
+      evidence links.
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/issues/7#issuecomment-7492683638">
+        View Retry Request
+      </a>
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/issues/7#issuecomment-7493619609">
+        View Reviewer Confirmation
+      </a>
+    </p>
+
+    <p class="note">
+      The improvement was confirmed by the reviewer.
+      Her response did not specify the browser,
+      device, or individual résumé and profile
+      interaction results. These checks are not
+      claimed as independently passed.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Reciprocal Peer Review</h2>
+
+    <p>
+      I also reviewed Muniba's personal portfolio
+      as part of the classmate review process.
+    </p>
+
+    <p>
+      With AI assistance, I identified a missing
+      About section ID in her Build B navigation.
+      I suggested correcting the issue to improve
+      navigation.
+    </p>
+
+    <p>
+      Muniba implemented the correction. I reviewed
+      the updated implementation and completed
+      follow-up navigation and résumé testing
+      in the published portfolio.
+    </p>
+
+    <a href="https://github.com/mfnu906-ship-it/ai-career-atlas/issues/7">
+      View My Review of Muniba's Portfolio
+    </a>
+  </section>
+
+  <section>
+    <h2>9. Project and Professional Resources</h2>
+
+    <h3>THE EDIT — Individual Project</h3>
+
+    <ul>
+      <li>
+        <a href="https://grrvbwpv6g-create.github.io/is117-brand-studio/">
+          Project Website
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+          THE EDIT Repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/blob/main/SPEC.md">
+          Project Specification
+        </a>
+      </li>
+    </ul>
+
+    <h3>CAMPUS LOOP — Group Project</h3>
+
+    <p class="pending">Group project in progress</p>
+
+    <ul>
+      <li>
+        <a href="https://mfnu906-ship-it.github.io/is117-group-business/research.html">
+          Group Project Website
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business">
+          CAMPUS LOOP Repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business/blob/main/ghazia-member-2-contribution.md">
+          My Individual Contribution
+        </a>
+      </li>
+    </ul>
+
+    <p>
+      I will update the existing CAMPUS LOOP
+      case study when the group project is completed.
+    </p>
+
+    <h3>Professional Resources</h3>
+
+    <ul>
+      <li><a href="Resume.pdf">Public Résumé</a></li>
+
+      <li>
+        <a href="https://www.linkedin.com/in/ghazia-javed-57a8023aa">
+          LinkedIn Profile
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create">
+          GitHub Profile
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio">
+          Personal Portfolio Repository
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>10. AI Assistance and Understanding</h2>
+
+    <p>
+      I used ChatGPT to review classmate feedback,
+      evaluate possible improvements, assist with
+      React code changes, and organize this
+      improvement record.
+    </p>
+
+    <p>
+      I decided which layout to keep, updated
+      the ProjectCard component in GitHub Codespaces,
+      ran the production build, committed the
+      changes, and merged the pull request.
+    </p>
+
+    <p>
+      I understand that a reusable React component
+      allows the same improvement to appear in
+      both portfolio versions without duplicating
+      the project content.
+    </p>
+
+    <p>
+      I verified the production build results.
+      The generated files and deployment records
+      were also reviewed with AI assistance.
+    </p>
+
+    <p>
+      My full career reflection remains private
+      in Canvas.
+    </p>
+  </section>
+
+  <section>
+    <h2>11. Final Decision</h2>
+
+    <p>
+      I selected Version A — Project-First
+      because it allows hiring managers to find
+      my project evidence and individual
+      contributions more quickly.
+    </p>
+
+    <p>
+      Based on the peer review, implemented
+      improvement, and reviewer confirmation,
+      I decided to retain Version A as my
+      preferred portfolio layout.
+    </p>
+
+    <p>
+      Both versions remain published for comparison.
+      Outstanding independent browser checks
+      remain documented in Issue #7.
+    </p>
+
+    <a class="button" href="portfolio/version-a/">
+      View Final Selected Portfolio
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  Ghazia Javed | IS117 Personal Portfolio | Fall 2026
+</footer>
+
+</body>
+</html>
