@@ -5,7 +5,25 @@ export default function ProjectCard({ project }) {
 
       <h3>{project.title}</h3>
 
-      <p><strong>Project type:</strong> {project.type}</p>
+      <p>
+        <strong>Project type:</strong> {project.type}
+      </p>
+
+      <h4>Quick Access to Project Evidence</h4>
+
+      <div className="project-evidence">
+        <a className="button" href={project.website}>
+          View {project.title} Website
+        </a>
+
+        <a className="button" href={project.repository}>
+          View {project.title} Repository
+        </a>
+
+        <a className="button" href={project.evidence}>
+          View My Contribution Evidence
+        </a>
+      </div>
 
       <h4>Project Overview</h4>
       <p>{project.description}</p>
@@ -25,22 +43,6 @@ export default function ProjectCard({ project }) {
 
       <h4>Completed and Planned Work</h4>
       <p>{project.progress}</p>
-
-      <h4>Project Evidence</h4>
-
-      <a className="button" href={project.website}>
-        View Current Website
-      </a>
-
-      <a className="button" href={project.repository}>
-        View Repository
-      </a>
-
-      <p>
-        <a href={project.evidence}>
-          View My Contribution Evidence
-        </a>
-      </p>
     </article>
   );
 }
