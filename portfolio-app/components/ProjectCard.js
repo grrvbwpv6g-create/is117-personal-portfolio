@@ -1,3 +1,4 @@
+
 export default function ProjectCard({ project }) {
   return (
     <article className="project-card">
@@ -12,6 +13,12 @@ export default function ProjectCard({ project }) {
       <h4>Quick Access to Project Evidence</h4>
 
       <div className="project-evidence">
+        {project.article && (
+          <a className="button" href={project.article}>
+            Read Final Project Article
+          </a>
+        )}
+
         <a className="button" href={project.website}>
           View {project.title} Website
         </a>
@@ -29,6 +36,7 @@ export default function ProjectCard({ project }) {
       <p>{project.description}</p>
 
       <h4>My Individual Contributions</h4>
+
       <ul>
         {project.contributions.map((contribution) => (
           <li key={contribution}>{contribution}</li>
