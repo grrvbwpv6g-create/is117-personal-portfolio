@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ghazia Javed's individual CAMPUS LOOP group business case study: research, implementation, testing and peer review.">
+  <title>CAMPUS LOOP | Ghazia Javed Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #243247;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #172b4d;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      background: #233c60;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 28px;
+      margin-bottom: 24px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px #0000000d;
+    }
+
+    h2, h3 {
+      color: #172b4d;
+    }
+
+    h2 {
+      border-bottom: 2px solid #dce5ef;
+      padding-bottom: 10px;
+    }
+
+    a {
+      color: #175cb1;
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #b36b00;
+      outline-offset: 4px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #175cb1;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f7f9fc;
+      border: 1px solid #dce5ef;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .note {
+      background: #edf3fa;
+      border-left: 4px solid #175cb1;
+      padding: 15px;
+    }
+
+    .success {
+      color: #217346;
+      font-weight: bold;
+    }
+
+    .table-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    th, td {
+      border: 1px solid #dce5ef;
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #172b4d;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #526174;
+    }
+
+    @media (max-width: 650px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 18px;
+      }
+
+      main {
+        padding: 0 12px;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CAMPUS LOOP</h1>
+    <p>Group Business Case Study | Ghazia Javed</p>
+    <p>IS117-007 | Fall 2026 | December 8, 2026</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="portfolio-final.html">Portfolio Final</a>
+    <a href="the-edit.html">THE EDIT</a>
+    <a href="campus-loop.html" aria-current="page">CAMPUS LOOP</a>
+    <a href="#demo">Live Demo</a>
+    <a href="#review">Peer Review</a>
+  </nav>
+  <main>
+    <section>
+      <h2>1. Project Overview</h2>
+      <p>CAMPUS LOOP is a proposed student backpack brand that helps college students organize their everyday essentials. Our brand message is “Carry your day. Keep it simple.” I worked with Muniba Sarwar to research the business, plan the website, compare two customer experiences, and document our testing.</p>
+      <p><strong>Status:</strong> Both prototypes are implemented and the team selected Build B. Independent outside-classmate feedback, a customer-feedback-based change, and a retry remain pending. The project is a classroom demonstration, not a real store.</p>
+      <a class="button" href="https://mfnu906-ship-it.github.io/is117-group-business/build-b.html">Try Selected Build B</a>
+      <a class="button" href="https://mfnu906-ship-it.github.io/is117-group-business/build-a.html">Try Build A</a>
+      <a class="button" href="https://github.com/mfnu906-ship-it/is117-group-business">View Source Code</a>
+      <a class="button" href="https://mfnu906-ship-it.github.io/is117-group-business/improve.html">Shared Improve Record</a>
+    </section>
+    <section>
+      <h2>2. Problem and Target Customer</h2>
+      <p>College commuters need to carry items such as a laptop, notebooks, a charger and a water bottle. Incomplete product information can make it difficult to judge whether a backpack meets those needs. Our goal was to make the decision more organized without making unsupported claims about backpack capacity.</p>
+      <div class="card">
+        <p><strong>Customer:</strong> A college commuter (a proposed persona, not an interviewed customer).</p>
+        <p><strong>Goal:</strong> Create and save an everyday essentials checklist, then recover it after refreshing the page.</p>
+        <p><strong>Business value:</strong> Give students a clearer way to organize their requirements before comparing them with verified product specifications.</p>
+      </div>
+    </section>
+    <section>
+      <h2>3. My Research and Planning</h2>
+      <p>I researched the Fjällräven Kånken backpack and examined how its official product page explains dimensions, materials, capacity and storage. I compared a practical campus backpack direction with a style-focused lifestyle backpack direction. Our team selected the practical campus direction because it fits the proposed commuter audience.</p>
+      <p>I also developed two fictional student persona hypotheses: the commuter student and the style-conscious student. These were planning assumptions, not interview findings. I helped document our customer task and reviewed competitor sources and product information.</p>
+      <p><a href="https://github.com/mfnu906-ship-it/is117-group-business/blob/main/ghazia-member-2-contribution.md">My individual research contribution</a> · <a href="https://mfnu906-ship-it.github.io/is117-group-business/research.html">Group research</a> · <a href="https://mfnu906-ship-it.github.io/is117-group-business/plan.html">Group plan</a></p>
+    </section>
+    <section>
+      <h2>4. Two Versions and Launch Decision</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Build A — Product Details</h3>
+          <p>A direct, simpler experience for reviewing product information and identifying specifications that are not confirmed.</p>
+          <p><strong>Trade-off:</strong> Quick to read, but less personalized.</p>
+          <a href="https://mfnu906-ship-it.github.io/is117-group-business/build-a.html">Try Build A</a>
+        </article>
+        <article class="card">
+          <h3>Build B — Guided Checklist (Selected)</h3>
+          <p>An interactive experience for selecting essentials, optionally choosing a laptop size, saving a checklist and restoring it in the same browser.</p>
+          <p><strong>Trade-off:</strong> More personalized, but requires additional steps and browser storage.</p>
+          <a href="https://mfnu906-ship-it.github.io/is117-group-business/build-b.html">Try Build B</a>
+        </article>
+      </div>
+      <p>Muniba and I selected Build B because the checklist gives commuters a more useful and personalized way to organize their needs. Build A remains available as a product information reference. This decision reflects our comparison and internal review, not independent customer validation.</p>
+      <a href="https://mfnu906-ship-it.github.io/is117-group-business/build.html">View the full A/B comparison and test record</a>
+    </section>
+    <section id="demo">
+      <h2>5. Live Customer Demonstration</h2>
+      <ol>
+        <li>Open Build B as a college commuter.</li>
+        <li>Select Laptop, Notebooks, Charger and Water bottle.</li>
+        <li>Optionally select a 15-inch laptop.</li>
+        <li>Click Save my checklist and view the summary and save status.</li>
+        <li>Refresh in the same browser and check whether the selections and summary return.</li>
+        <li>Click Reset and check that the saved selections are cleared.</li>
+      </ol>
+      <p class="note"><strong>Expected outcome:</strong> A saved, recoverable checklist of everyday essentials. The prototype does not confirm that these items fit a real backpack, process orders or collect payment.</p>
+      <a class="button" href="https://mfnu906-ship-it.github.io/is117-group-business/build-b.html">Start Live Demonstration</a>
+    </section>
+    <section>
+      <h2>6. Individual and Team Contributions</h2>
+      <h3>Ghazia Javed — <a href="https://github.com/grrvbwpv6g-create">grrvbwpv6g-create</a></h3>
+      <ul>
+        <li>Researched Fjällräven Kånken, compared business positioning and created student persona hypotheses.</li>
+        <li>Contributed planning content and reviewed the proposed customer experience.</li>
+        <li>Created the shared Build A/B comparison page and documented version decisions and testing results.</li>
+        <li>Added Build A/B navigation to the group homepage.</li>
+        <li>Reviewed HTML structure, responsive CSS, product content, sources and navigation; reported keyboard and mobile checks.</li>
+        <li>Updated the comparison documentation based on Muniba's review.</li>
+      </ul>
+      <h3>Muniba Sarwar — <a href="https://github.com/mfnu906-ship-it">mfnu906-ship-it</a></h3>
+      <p>Muniba implemented both builds, shared CSS and JavaScript, checklist summary, browser storage recovery and Reset. She tested the customer workflow and reviewed my comparison page and documentation. I reviewed her builds and navigation rather than claiming that I implemented her checklist code.</p>
+    </section>
+    <section>
+      <h2>7. Testing and Verification</h2>
+      <p>The following are recorded team checks from the shared Build A/B and Improve records, not new independent test results.</p>
+      <div class="table-container">
+      <table>
+        <thead><tr><th scope="col">Check</th><th scope="col">Tester</th><th scope="col">Recorded result</th></tr></thead>
+        <tbody>
+          <tr><td>Both builds load and product categories are visible</td><td>Muniba</td><td>Passed</td></tr>
+          <tr><td>Checklist selection, summary, refresh recovery and Reset</td><td>Muniba</td><td>Reported passed</td></tr>
+          <tr><td>Navigation between versions</td><td>Ghazia</td><td>Reported passed</td></tr>
+          <tr><td>Keyboard access using Tab, Shift + Tab, Enter and Space</td><td>Ghazia</td><td>Reported passed</td></tr>
+          <tr><td>Mobile layout and readability</td><td>Both</td><td>Reported passed</td></tr>
+          <tr><td>Product sources and unconfirmed specifications</td><td>Ghazia</td><td>Unknown specifications identified</td></tr>
+          <tr><td>Outside-classmate customer task and retry</td><td>Outside reviewer</td><td>Pending; no results claimed</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <a href="https://mfnu906-ship-it.github.io/is117-group-business/build.html">Detailed testing record</a>
+    </section>
+    <section id="review">
+      <h2>8. Peer Review, Changes and Confirmation</h2>
+      <p>Muniba reviewed my planning and comparison documentation. During the planning review she identified repeated sections and requested a consolidated Plan page. I updated the planning content and received her confirmation. For the Build A/B comparison, she approved the links, navigation, team contributions and testing documentation, agreed on Build B, and requested clearer documentation of unfinished independent testing.</p>
+      <p>I updated Section 07 to record her approval and the pending outside review. She then asked me to update Section 11 because the comparison page had already been reviewed. I removed completed items from the remaining-work list and clarified the outstanding tasks. On December 8 she reviewed the updated section and approved it.</p>
+      <ul>
+        <li><a href="https://github.com/mfnu906-ship-it/is117-group-business/issues/1">Issue #1 — Group research review</a></li>
+        <li><a href="https://github.com/mfnu906-ship-it/is117-group-business/issues/2">Issue #2 — My research review</a></li>
+        <li><a href="https://github.com/mfnu906-ship-it/is117-group-business/issues/3">Issue #3 — Planning and peer feedback</a></li>
+        <li><a href="https://github.com/mfnu906-ship-it/is117-group-business/pull/4">Pull Request #4 — Planning contribution</a></li>
+        <li><a href="https://github.com/mfnu906-ship-it/is117-group-business/issues/5">Issue #5 — Build A/B review and changes (open)</a></li>
+        <li><a href="https://github.com/mfnu906-ship-it/is117-group-business/issues/5#issuecomment-7522439283">Muniba's Section 11 feedback</a></li>
+        <li><a href="https://github.com/mfnu906-ship-it/is117-group-business/issues/5#issuecomment-7522573085">Muniba's final approval of the documentation change</a></li>
+      </ul>
+      <p class="note"><strong>Independent review limitation:</strong> An outside-classmate review was requested, but no response was received as of this record. Muniba is my teammate, so her documentation review is not a substitute for an outside customer test. No independent customer feedback, resulting product change or reviewer retry is claimed.</p>
+    </section>
+    <section>
+      <h2>9. Tools and AI Assistance</h2>
+      <p>The project uses HTML, CSS, JavaScript, localStorage and GitHub Pages. GitHub issues and pull requests document our decisions and review. The checklist stores demo data in the current browser; it does not require an account or a server.</p>
+      <p>I used ChatGPT to help interpret assignment requirements, review HTML, organize testing and documentation, and draft and publish this portfolio article with AI assistance. My contributions and the team's reported checks are described separately from AI assistance. AI was not used as an independent classmate reviewer.</p>
+    </section>
+    <section>
+      <h2>10. Results, Learning and Next Steps</h2>
+      <p>The team produced two prototypes and selected a guided checklist as the preferred customer experience. I learned how competitor research, user needs, clear requirements, accessibility checks and peer review can support a business decision. The comparison page makes our rationale and evidence easier to understand.</p>
+      <p>The next steps are to validate student assumptions with real users, obtain independent feedback and a retry, and verify actual backpack specifications before making product-fit claims. This case study remains in progress until that evidence is available.</p>
+      <p><a href="https://mfnu906-ship-it.github.io/is117-group-business/improve.html">Shared improvement record</a> · <a href="https://github.com/mfnu906-ship-it/is117-group-business">Project repository</a> · <a href="portfolio-final.html">Back to my portfolio final</a></p>
+    </section>
+  </main>
+  <footer>Ghazia Javed | IS117 Personal Portfolio | Fall 2026</footer>
+</body>
+</html>
