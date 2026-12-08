@@ -1,3 +1,4 @@
+
 import ProjectCard from "./ProjectCard";
 
 const root = "/is117-personal-portfolio";
@@ -6,29 +7,36 @@ const base = `${root}/portfolio`;
 const projects = [
   {
     title: "THE EDIT",
-    status: "Initial storefront completed",
-    type: "T-shirt Brand Studio Project",
+    status: "Storefront Implementation Completed",
+    type: "Individual T-shirt Brand Studio Project",
     description:
-      "THE EDIT is a minimalist white T-shirt brand concept designed for young professionals who value simple and versatile everyday style.",
+      "THE EDIT is a minimalist white T-shirt brand designed for young professionals who value simple, versatile, and polished everyday style. The project includes two interactive storefront versions, automatic total calculation, demo checkout, and saved order recovery after refreshing the website.",
     contributions: [
       "Researched UNIQLO, Everlane, and COS.",
       "Compared different visual design approaches.",
-      "Selected a modernist brand direction.",
-      "Documented audience hypotheses and design decisions.",
-      "Developed user stories and participated in peer review.",
+      "Selected a modernist brand identity.",
+      "Developed five user stories and acceptance checks.",
+      "Worked on two storefront versions with AI assistance.",
+      "Selected Version A as the final storefront.",
+      "Requested and evaluated independent classmate feedback.",
+      "Implemented usability improvements with AI assistance.",
+      "Reviewed automated testing and deployment results.",
+      "Documented project decisions, results, and limitations.",
     ],
     decision:
-      "I selected a modernist design because its clean typography, neutral colors, and simple layout support a professional brand identity.",
+      "I selected Version A because its product-first layout provides quick access to price, size, quantity, and checkout controls. Although my reviewer preferred Version B, I retained Version A and implemented her suggestions to improve quantity selection and checkout visibility.",
     skills:
-      "Competitor research, audience analysis, documentation, requirements gathering, and web development.",
+      "Competitor research, business analysis, requirements gathering, HTML, CSS, JavaScript, usability testing, and project documentation.",
     progress:
-      "The initial storefront, brand identity, and style guide are completed. Further shopping-flow improvements and verification are planned. This is a classroom prototype, not a real online store.",
+      "Both storefront versions, demo checkout, saved order recovery, and peer-requested improvements are implemented. Fourteen automated browser tests were reported as passing. The reviewer completed a shopping retry. Testing evidence, peer feedback, and remaining limitations are documented in the final project article. This is a classroom prototype, not a real online store.",
+    article:
+      "https://grrvbwpv6g-create.github.io/is117-personal-portfolio/the-edit.html",
     website:
-      "https://grrvbwpv6g-create.github.io/is117-brand-studio/",
+      "https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-a.html",
     repository:
       "https://github.com/grrvbwpv6g-create/is117-brand-studio",
     evidence:
-      "https://github.com/grrvbwpv6g-create/is117-brand-studio/blob/main/SPEC.md",
+      "https://grrvbwpv6g-create.github.io/is117-brand-studio/improve.html",
   },
   {
     title: "CAMPUS LOOP",
@@ -62,6 +70,7 @@ function Projects() {
   return (
     <section id="projects">
       <h2>Featured Projects</h2>
+
       <p>
         Explore my coursework, design decisions,
         individual contributions, and project evidence.
@@ -234,21 +243,42 @@ function Contributions() {
 
       <p>
         I used ChatGPT to help generate React components,
-        CSS styling, Next.js configuration, and
-        implementation instructions.
+        CSS styling, Next.js configuration,
+        implementation instructions, and project
+        documentation.
       </p>
 
       <p>
         My responsibilities include reviewing the content,
         understanding the code, testing both layouts,
-        and deciding which version best supports the
-        needs of a hiring manager.
+        evaluating peer feedback, and deciding which
+        version best supports the needs of a hiring manager.
       </p>
 
       <div className="note">
-        Testing and peer review results will be documented
-        in the Build A/B record after the checks are
-        completed.
+        <p>
+          Portfolio testing, peer feedback, implemented
+          improvements, and reviewer confirmation are
+          documented in the Build A/B and Improve records.
+        </p>
+
+        <p>
+          <a href={`${root}/build.html`}>
+            View Build A/B Record
+          </a>
+        </p>
+
+        <p>
+          <a href={`${root}/improve.html`}>
+            View Portfolio Improvement Record
+          </a>
+        </p>
+
+        <p>
+          <a href={`${root}/the-edit.html`}>
+            Read THE EDIT Final Project Article
+          </a>
+        </p>
       </div>
     </section>
   );
@@ -267,6 +297,7 @@ export default function Portfolio({ version }) {
         <h1>Ghazia Javed</h1>
         <p>Information Systems Student at NJIT</p>
         <p>Aspiring Business Analyst</p>
+
         <p>
           Version {version} —{" "}
           {projectFirst ? "Project-First" : "Career-First"}
@@ -289,7 +320,11 @@ export default function Portfolio({ version }) {
           </>
         )}
 
-        <a href="#profiles">Profiles & Code</a>
+        <a href="#profiles">Profiles &amp; Code</a>
+
+        <a href={`${root}/the-edit.html`}>
+          THE EDIT
+        </a>
 
         <a
           href={`${base}/version-${projectFirst ? "b" : "a"}/`}
@@ -326,6 +361,12 @@ export default function Portfolio({ version }) {
           <a href={`${root}/index.html`}>Project Record</a>
           {" | "}
           <a href={`${root}/plan.html`}>Portfolio Plan</a>
+          {" | "}
+          <a href={`${root}/improve.html`}>Improve</a>
+          {" | "}
+          <a href={`${root}/the-edit.html`}>
+            THE EDIT Final Article
+          </a>
         </p>
       </footer>
     </div>
