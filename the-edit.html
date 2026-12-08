@@ -1,0 +1,913 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THE EDIT | Ghazia Javed Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #243247;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #172b4d;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      background: #233c60;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 28px;
+      margin-bottom: 24px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px #0000000d;
+    }
+
+    h2, h3 {
+      color: #172b4d;
+    }
+
+    h2 {
+      border-bottom: 2px solid #dce5ef;
+      padding-bottom: 10px;
+    }
+
+    a {
+      color: #175cb1;
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #b36b00;
+      outline-offset: 4px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #175cb1;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f7f9fc;
+      border: 1px solid #dce5ef;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .note {
+      background: #edf3fa;
+      border-left: 4px solid #175cb1;
+      padding: 15px;
+    }
+
+    .success {
+      color: #217346;
+      font-weight: bold;
+    }
+
+    .table-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    th, td {
+      border: 1px solid #dce5ef;
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #172b4d;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #526174;
+    }
+
+    @media (max-width: 650px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 18px;
+      }
+
+      main {
+        padding: 0 12px;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>THE EDIT</h1>
+
+  <p>Effortless Confidence Through Simple, Versatile Everyday Style</p>
+
+  <p>Individual T-shirt Brand Studio Project</p>
+
+  <p>Ghazia Javed | IS117-007 | Fall 2026</p>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="index.html">Portfolio Home</a>
+  <a href="portfolio/version-a/">My Portfolio</a>
+  <a href="#problem">Problem</a>
+  <a href="#solution">Solution</a>
+  <a href="#testing">Testing</a>
+  <a href="#improvement">Improvements</a>
+  <a href="#reflection">Reflection</a>
+</nav>
+
+<main>
+
+  <section>
+    <h2>1. Project Overview</h2>
+
+    <p>
+      THE EDIT is a minimalist white T-shirt brand
+      designed for young professionals who value
+      simple, versatile, and polished everyday clothing.
+    </p>
+
+    <p>
+      I developed two storefront layouts for the same
+      product and compared their shopping experiences.
+      Both versions allow customers to select a size
+      and quantity, review their total, place a demo
+      order, and recover their completed order after
+      refreshing the page.
+    </p>
+
+    <p>
+      <strong>Project type:</strong> Individual project
+    </p>
+
+    <p>
+      <strong>Developer:</strong> Ghazia Javed
+    </p>
+
+    <p>
+      <strong>GitHub username:</strong> grrvbwpv6g-create
+    </p>
+
+    <p class="note">
+      This is an educational storefront prototype.
+      Product information and prices are fictional.
+      No real payments or purchases are processed.
+    </p>
+
+    <a class="button"
+       href="https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-a.html">
+      Try Final Store
+    </a>
+
+    <a class="button"
+       href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+      View Source Code
+    </a>
+
+    <a class="button"
+       href="https://grrvbwpv6g-create.github.io/is117-brand-studio/improve.html">
+      Improvement Record
+    </a>
+  </section>
+
+  <section id="problem">
+    <h2>2. Problem and Target Audience</h2>
+
+    <p>
+      Online shoppers may become frustrated when
+      product information, size options, pricing,
+      and checkout controls are difficult to find.
+      They may also lose confidence if they cannot
+      recover their order information after refreshing
+      a website.
+    </p>
+
+    <p>
+      My goal was to create a simple shopping
+      experience that makes important purchasing
+      information easy to understand and allows
+      shoppers to recover their completed demo orders.
+    </p>
+
+    <h3>Target Shopper</h3>
+
+    <p>
+      The intended audience is young professionals
+      looking for an everyday white T-shirt that
+      can be worn in casual and smart-casual settings.
+    </p>
+
+    <p>
+      The audience represents a design hypothesis
+      based on competitor research rather than
+      a validated customer interview study.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Competitor Research and Brand Decisions</h2>
+
+    <p>
+      I researched UNIQLO, Everlane, and COS
+      to understand how established clothing brands
+      communicate simplicity, versatility, and
+      product quality.
+    </p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Competitor</th>
+            <th scope="col">Design Inspiration</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>UNIQLO</td>
+            <td>Practical everyday clothing and clear product information.</td>
+          </tr>
+
+          <tr>
+            <td>Everlane</td>
+            <td>Simple and versatile wardrobe essentials.</td>
+          </tr>
+
+          <tr>
+            <td>COS</td>
+            <td>Refined visual presentation and minimalist design.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      Based on this research, I selected a modernist
+      design direction using neutral colors,
+      clean typography, organized layouts,
+      and a clear visual hierarchy.
+    </p>
+
+    <p>
+      These choices support THE EDIT's professional
+      and minimalist brand identity while keeping
+      the shopping process easy to follow.
+    </p>
+
+    <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/blob/main/SPEC.md">
+      View Research and Brand Specification
+    </a>
+  </section>
+
+  <section>
+    <h2>4. Comparing Two Storefront Versions</h2>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Version A — Product-First</h3>
+
+        <p class="success">Selected Final Version</p>
+
+        <p>
+          Prioritizes the product, price, size,
+          quantity, and purchasing controls.
+        </p>
+
+        <p>
+          Designed for shoppers who want to make
+          purchasing decisions efficiently.
+        </p>
+
+        <a class="button"
+           href="https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-a.html">
+          Open Version A
+        </a>
+      </article>
+
+      <article class="card">
+        <h3>Version B — Lifestyle-First</h3>
+
+        <p>Alternative Version</p>
+
+        <p>
+          Emphasizes lifestyle presentation,
+          styling inspiration, and the product's
+          role in everyday outfits.
+        </p>
+
+        <p>
+          Designed for shoppers who prefer
+          exploring the brand before purchasing.
+        </p>
+
+        <a class="button"
+           href="https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-b.html">
+          Open Version B
+        </a>
+      </article>
+
+    </div>
+
+    <h3>Final Design Decision</h3>
+
+    <p>
+      I selected Version A because its product-first
+      structure aligns with the needs of busy young
+      professionals who want quick access to
+      important purchasing information.
+    </p>
+
+    <p>
+      Although my reviewer preferred Version B,
+      I retained Version A and incorporated her
+      suggestions to improve its shopping experience.
+    </p>
+
+    <a href="https://grrvbwpv6g-create.github.io/is117-brand-studio/build.html">
+      View Full Build A/B Comparison
+    </a>
+  </section>
+
+  <section id="solution">
+    <h2>5. Working Solution</h2>
+
+    <p>
+      Both storefronts use shared JavaScript
+      to support the complete demo shopping workflow.
+    </p>
+
+    <ul>
+      <li>Display the white T-shirt and its $28 price.</li>
+      <li>Allow customers to select a size.</li>
+      <li>Allow customers to select a quantity.</li>
+      <li>Calculate the shopping bag total automatically.</li>
+      <li>Prevent checkout when the shopping bag is empty.</li>
+      <li>Generate a unique demo order reference.</li>
+      <li>Save completed orders in browser localStorage.</li>
+      <li>Recover the same order reference and total after refreshing.</li>
+    </ul>
+
+    <h3>How Order Recovery Works</h3>
+
+    <p>
+      JavaScript creates an order object containing
+      a unique reference, the selected storefront
+      version, product sizes, quantities, and total.
+    </p>
+
+    <p>
+      The completed order is converted into JSON
+      and saved using localStorage. When the page
+      reloads, JavaScript reads the saved data and
+      displays the previous orders in Order History.
+    </p>
+
+    <p>
+      This allows completed orders to remain available
+      after refreshing the page in the same browser.
+      No database or real payment service is required
+      for this classroom prototype.
+    </p>
+
+    <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/blob/main/public/shop-ab.js">
+      View Shopping and Order Recovery JavaScript
+    </a>
+  </section>
+
+  <section>
+    <h2>6. Live Demonstration</h2>
+
+    <p>
+      The following shopping task demonstrates
+      the main functionality of my selected storefront.
+    </p>
+
+    <div class="table-container">
+      <table>
+        <tbody>
+          <tr>
+            <th scope="row">Product</th>
+            <td>White T-shirt</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Size</th>
+            <td>Medium</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Quantity</th>
+            <td>2</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Unit Price</th>
+            <td>$28.00</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Expected Total</th>
+            <td class="success">$56.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <ol>
+      <li>Open Version A.</li>
+      <li>Select Medium and quantity 2.</li>
+      <li>Add the shirts to the demo bag.</li>
+      <li>Confirm the total is $56.00.</li>
+      <li>Open Demo Checkout.</li>
+      <li>Enter a fictional customer name.</li>
+      <li>Place the demo order.</li>
+      <li>Record the generated order reference.</li>
+      <li>Refresh the page in the same browser.</li>
+      <li>Confirm the reference and total match in Order History.</li>
+    </ol>
+
+    <a class="button"
+       href="https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-a.html">
+      Start Live Demonstration
+    </a>
+  </section>
+
+  <section id="improvement">
+    <h2>7. Peer Feedback and Meaningful Improvements</h2>
+
+    <p>
+      <strong>Reviewer:</strong> Muniba Sarwar
+    </p>
+
+    <p>
+      <strong>GitHub username:</strong> mfnu906-ship-it
+    </p>
+
+    <p>
+      Muniba independently tested both storefront
+      versions and reported that she successfully
+      completed demo purchases and recovered the
+      order reference and total after refreshing.
+    </p>
+
+    <p>
+      She preferred Version B but suggested making
+      the quantity selector and checkout access
+      more noticeable.
+    </p>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Before</h3>
+
+        <ul>
+          <li>Quantity selection was less noticeable.</li>
+          <li>Checkout access was less direct.</li>
+          <li>Important purchasing controls needed greater emphasis.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>After</h3>
+
+        <ul>
+          <li>Enlarged the quantity selector.</li>
+          <li>Emphasized the quantity label.</li>
+          <li>Added a Go to Demo Checkout button.</li>
+          <li>Improved the visibility of the checkout section.</li>
+        </ul>
+      </article>
+
+    </div>
+
+    <p>
+      I implemented these improvements in both
+      versions while preserving their original
+      design differences.
+    </p>
+
+    <p>
+      Muniba confirmed that the updated quantity
+      selector was easier to notice and that the
+      direct checkout link made shopping more convenient.
+    </p>
+
+    <ul>
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/14">
+          Issue #14 — Peer Feedback and Retry
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/pull/15">
+          Pull Request #15 — Implemented Improvements
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/14#issuecomment-7401768630">
+          Reviewer Confirmation of Improvements
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="testing">
+    <h2>8. Testing and Verification</h2>
+
+    <p>
+      Automated Playwright browser tests were used
+      to check the shopping workflow, input validation,
+      order recovery, and responsive layouts.
+      Pull Request #15 records 14 passing browser tests.
+    </p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Test</th>
+            <th scope="col">Expected Result</th>
+            <th scope="col">Recorded Result</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Product price</td>
+            <td>Display $28.00</td>
+            <td class="success">Passed</td>
+          </tr>
+
+          <tr>
+            <td>Missing size</td>
+            <td>Show validation message</td>
+            <td class="success">Passed</td>
+          </tr>
+
+          <tr>
+            <td>Invalid quantity</td>
+            <td>Reject invalid input</td>
+            <td class="success">Passed</td>
+          </tr>
+
+          <tr>
+            <td>Two Medium shirts</td>
+            <td>Calculate $56.00</td>
+            <td class="success">Passed</td>
+          </tr>
+
+          <tr>
+            <td>Empty shopping bag</td>
+            <td>Prevent checkout</td>
+            <td class="success">Passed</td>
+          </tr>
+
+          <tr>
+            <td>Demo checkout</td>
+            <td>Generate order reference</td>
+            <td class="success">Passed</td>
+          </tr>
+
+          <tr>
+            <td>Page refresh</td>
+            <td>Recover matching reference and total</td>
+            <td class="success">Passed in automated tests</td>
+          </tr>
+
+          <tr>
+            <td>Mobile layout</td>
+            <td>Fit a 375-pixel viewport</td>
+            <td class="success">Passed in automated tests</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/blob/main/tests/browser/shop-ab.spec.js">
+      View Automated Purchase and Recovery Tests
+    </a>
+
+    <h3>Independent Reviewer Retry</h3>
+
+    <p>
+      On December 7, 2026, Muniba independently
+      repeated the shopping task on Version A
+      and successfully completed the demo purchase.
+    </p>
+
+    <div class="card">
+      <p><strong>Size:</strong> Medium</p>
+
+      <p><strong>Quantity:</strong> 2</p>
+
+      <p><strong>Total:</strong> $56.00</p>
+
+      <p>
+        <strong>Recorded order reference:</strong>
+        EDIT-B117279A-8822-4176-A2B3-DEFA38CF559C
+      </p>
+
+      <p class="success">
+        Checkout completed and order appeared
+        in Order History.
+      </p>
+    </div>
+
+    <p>
+      Her public retry comment confirms the completed
+      purchase and order history entry. The final
+      refresh and phone checks are recorded separately
+      as owner-reported confirmation in the Improve page,
+      rather than itemized results in her GitHub comment.
+    </p>
+
+    <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/14#issuecomment-7495690021">
+      View Independent Reviewer Retry
+    </a>
+  </section>
+
+  <section>
+    <h2>9. My Individual Contributions</h2>
+
+    <p>
+      This was my individual T-shirt project.
+      My responsibilities included researching
+      competitors, selecting the target audience,
+      planning the brand identity, and evaluating
+      the two storefront directions.
+    </p>
+
+    <ul>
+      <li>Researched UNIQLO, Everlane, and COS.</li>
+      <li>Selected THE EDIT brand and modernist design.</li>
+      <li>Developed five user stories and acceptance checks.</li>
+      <li>Worked on the two storefront versions with AI assistance.</li>
+      <li>Selected Version A as my preferred design.</li>
+      <li>Requested and evaluated independent classmate feedback.</li>
+      <li>Implemented improvements with AI assistance.</li>
+      <li>Reviewed testing and deployment results.</li>
+      <li>Documented project decisions and limitations.</li>
+    </ul>
+
+    <h3>Reciprocal Peer Review</h3>
+
+    <p>
+      I also participated in peer review by
+      reviewing Muniba's PUREFORM storefront
+      and documenting feedback in her GitHub issue.
+    </p>
+
+    <a href="https://github.com/mfnu906-ship-it/is117-brand-studio/issues/15">
+      View My Peer Review Contribution
+    </a>
+  </section>
+
+  <section>
+    <h2>10. Tools and AI Assistance</h2>
+
+    <ul>
+      <li><strong>HTML:</strong> Website structure.</li>
+      <li><strong>CSS:</strong> Styling and responsive layouts.</li>
+      <li><strong>JavaScript:</strong> Interactive shopping functionality.</li>
+      <li><strong>localStorage:</strong> Completed demo order persistence.</li>
+      <li><strong>Playwright:</strong> Automated browser testing.</li>
+      <li><strong>GitHub:</strong> Version control and peer review.</li>
+      <li><strong>GitHub Codespaces:</strong> Development environment.</li>
+      <li><strong>GitHub Pages:</strong> Website publishing.</li>
+    </ul>
+
+    <p>
+      I used ChatGPT to assist with design exploration,
+      code generation, troubleshooting, testing guidance,
+      feedback evaluation, and project documentation,
+      including drafting this final portfolio article.
+    </p>
+
+    <p>
+      My responsibilities included selecting the
+      design direction, making project decisions,
+      reviewing the generated code, working with
+      GitHub, evaluating feedback, and understanding
+      how the main shopping workflow operates.
+    </p>
+
+    <p>
+      AI assistance did not replace the independent
+      classmate review. The peer feedback and retry
+      evidence are linked to the original GitHub comments.
+    </p>
+
+    <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/blob/main/LEARNING.md">
+      View Project Learning Record
+    </a>
+  </section>
+
+  <section id="reflection">
+    <h2>11. Results, Learning, and Next Steps</h2>
+
+    <h3>Final Result</h3>
+
+    <p>
+      THE EDIT provides two functional demo
+      storefronts with product selection, automatic
+      total calculation, checkout confirmation,
+      and browser-based order recovery.
+    </p>
+
+    <p>
+      Version A remains my preferred storefront.
+      Peer feedback helped improve the visibility
+      of the quantity selector and checkout controls
+      without changing the overall brand direction.
+    </p>
+
+    <h3>What I Learned</h3>
+
+    <p>
+      I learned that even small interface decisions
+      can affect how easily customers complete
+      a shopping task. Comparing two designs and
+      collecting feedback helped me make more
+      informed decisions about usability.
+    </p>
+
+    <p>
+      I also learned how JavaScript manages
+      changing shopping information and how
+      localStorage preserves completed order data
+      when a website is refreshed.
+    </p>
+
+    <h3>Current Limitations</h3>
+
+    <ul>
+      <li>This is not a real online store.</li>
+      <li>No real payments or shipments are processed.</li>
+      <li>Completed orders are stored locally in the same browser.</li>
+      <li>Orders do not synchronize across devices.</li>
+      <li>Clearing browser storage removes saved orders.</li>
+      <li>The shopping bag itself does not persist after refreshing.</li>
+      <li>Customer feedback is based on a limited review sample.</li>
+    </ul>
+
+    <h3>What I Would Try Next</h3>
+
+    <p>
+      I would test the storefront with additional
+      shoppers, improve product accessibility,
+      and explore database-backed order storage
+      for recovering orders across different devices.
+    </p>
+
+    <p>
+      These are possible future improvements,
+      not features included in the current prototype.
+    </p>
+  </section>
+
+  <section>
+    <h2>12. Project Resources</h2>
+
+    <ul>
+      <li>
+        <a href="https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-a.html">
+          Final Storefront — Version A
+        </a>
+      </li>
+
+      <li>
+        <a href="https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-b.html">
+          Alternative Storefront — Version B
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+          GitHub Source Code Repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://grrvbwpv6g-create.github.io/is117-brand-studio/plan.html">
+          Plan Checkpoint
+        </a>
+      </li>
+
+      <li>
+        <a href="https://grrvbwpv6g-create.github.io/is117-brand-studio/build.html">
+          Build A/B Checkpoint
+        </a>
+      </li>
+
+      <li>
+        <a href="https://grrvbwpv6g-create.github.io/is117-brand-studio/improve.html">
+          Improve Checkpoint
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/14">
+          Peer Review and Retry Issue #14
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/pull/15">
+          Improvement Pull Request #15
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/12">
+          Build Implementation Issue #12
+        </a>
+      </li>
+    </ul>
+
+    <a class="button" href="portfolio/version-a/">
+      Return to My Portfolio
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <p>Ghazia Javed | Information Systems | NJIT</p>
+  <p>IS117-007 | Fall 2026 | THE EDIT Final Project</p>
+</footer>
+
+</body>
+</html>
