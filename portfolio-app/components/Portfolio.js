@@ -56,7 +56,7 @@ const projects = [
     skills:
       "Business research, requirements analysis, teamwork, customer understanding, and documentation.",
     progress:
-      "My research contribution and positioning analysis are completed. Further website development and customer validation are planned. Persona hypotheses have not been validated through customer interviews.",
+  "My research contribution and positioning analysis are completed. An independent outside-classmate review was requested, but no response was received. Independent feedback and follow-up improvement testing remain pending. Persona hypotheses have not been validated through customer interviews.",
     website:
       "https://mfnu906-ship-it.github.io/is117-group-business/research.html",
     repository:
@@ -321,7 +321,9 @@ export default function Portfolio({ version }) {
         )}
 
         <a href="#profiles">Profiles &amp; Code</a>
-
+<a href={`${root}/portfolio-final.html`}>
+  Portfolio Final Article
+</a>
         <a href={`${root}/the-edit.html`}>
           THE EDIT
         </a>

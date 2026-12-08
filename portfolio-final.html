@@ -1,0 +1,713 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Portfolio | Final Project</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #243247;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #172b4d;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    nav {
+      background: #233c60;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 28px;
+      margin-bottom: 24px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px #0000000d;
+    }
+
+    h2, h3 {
+      color: #172b4d;
+    }
+
+    h2 {
+      border-bottom: 2px solid #dce5ef;
+      padding-bottom: 10px;
+    }
+
+    a {
+      color: #175cb1;
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #b36b00;
+      outline-offset: 4px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #175cb1;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px 5px 5px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f7f9fc;
+      border: 1px solid #dce5ef;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .success {
+      color: #217346;
+      font-weight: bold;
+    }
+
+    .pending {
+      color: #805500;
+      font-weight: bold;
+    }
+
+    .note {
+      background: #edf3fa;
+      border-left: 4px solid #175cb1;
+      padding: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #526174;
+    }
+
+    @media (max-width: 650px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Personal Portfolio — Final Project</h1>
+  <p>Connecting Career Goals with Evidence of My Work</p>
+  <p>Ghazia Javed | Information Systems</p>
+  <p>IS117-007 | Fall 2026</p>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="research.html">Research</a>
+  <a href="plan.html">Plan</a>
+  <a href="build.html">Build A/B</a>
+  <a href="improve.html">Improve</a>
+  <a href="portfolio-final.html" aria-current="page">Final Project</a>
+  <a href="Resume.pdf">Résumé</a>
+</nav>
+
+<main>
+
+  <section>
+    <h2>1. Project Overview</h2>
+
+    <p>
+      I created a professional portfolio to present my
+      coursework, individual contributions, technical skills,
+      and career interests to potential employers.
+    </p>
+
+    <p>
+      As an Information Systems student at the New Jersey
+      Institute of Technology, my target career role is
+      Business Analyst.
+    </p>
+
+    <p>
+      My goal was to create a portfolio that allows hiring
+      managers to understand my career direction and quickly
+      find evidence of my work.
+    </p>
+
+    <a class="button" href="portfolio/version-a/">
+      Open Final Portfolio
+    </a>
+
+    <a class="button"
+       href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio">
+      View Source Code
+    </a>
+  </section>
+
+  <section>
+    <h2>2. Problem and Target Audience</h2>
+
+    <h3>The Problem</h3>
+
+    <p>
+      Hiring managers may have limited time to review a
+      student's portfolio. Important information can be
+      difficult to find when projects, skills, and
+      individual contributions are not clearly organized.
+    </p>
+
+    <h3>Target Audience</h3>
+
+    <ul>
+      <li>Hiring managers</li>
+      <li>Internship recruiters</li>
+      <li>Employers seeking Information Systems students</li>
+      <li>Business analysis and technology professionals</li>
+    </ul>
+
+    <p>
+      I wanted visitors to identify my target role,
+      understand what I contributed, and access my
+      professional resources without unnecessary searching.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Career Research and Employer Requirements</h2>
+
+    <p><strong>Target role:</strong> Business Analyst</p>
+
+    <p>
+      During my career research, I examined an Implementation
+      Intern posting from Fast Enterprises and a Forward
+      Deployed Engineer Intern posting from Coinbase.
+    </p>
+
+    <p>
+      One responsibility described in the Fast Enterprises
+      posting was gathering client requirements and
+      understanding business processes during software
+      implementation.
+    </p>
+
+    <p>
+      This responsibility influenced my portfolio by
+      encouraging me to highlight research, requirements
+      analysis, design decisions, testing, and documentation
+      instead of displaying only finished websites.
+    </p>
+
+    <p>
+      <a href="https://careers-fastenterprises.icims.com/jobs/1709/implementation-intern/job?in_iframe=1">
+        Original Fast Enterprises Employer Posting
+      </a>
+    </p>
+
+    <p>
+      The employer posting was researched in November 2026.
+      Its current availability has not been reverified.
+    </p>
+
+    <a class="button" href="research.html">
+      View Career Research
+    </a>
+  </section>
+
+  <section>
+    <h2>4. Comparing Two Portfolio Versions</h2>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Version A — Project-First</h3>
+
+        <p class="success">Selected Final Version</p>
+
+        <p>
+          Presents project case studies and supporting
+          evidence before professional background information.
+        </p>
+
+        <p>
+          This layout helps hiring managers find examples
+          of my work more quickly.
+        </p>
+
+        <a class="button" href="portfolio/version-a/">
+          Open Version A
+        </a>
+      </article>
+
+      <article class="card">
+        <h3>Version B — Career-First</h3>
+
+        <p>Alternative Version</p>
+
+        <p>
+          Presents education, skills, and professional
+          experience before project case studies.
+        </p>
+
+        <p>
+          This layout may be useful for employers who
+          prioritize professional background.
+        </p>
+
+        <a class="button" href="portfolio/version-b/">
+          Open Version B
+        </a>
+      </article>
+
+    </div>
+
+    <h3>Final Design Decision</h3>
+
+    <p>
+      I selected Version A because it better supports my
+      goal of making project evidence and individual
+      contributions easy to find. My classmate also
+      preferred this approach.
+    </p>
+
+    <a href="build.html">View Build A/B Comparison Record</a>
+  </section>
+
+  <section>
+    <h2>5. Featured Project Case Studies</h2>
+
+    <article class="card">
+      <h3>THE EDIT — Individual Project</h3>
+
+      <p class="success">Storefront Implementation Completed</p>
+
+      <p>
+        THE EDIT is a minimalist white T-shirt brand
+        designed for young professionals who value
+        simple and versatile everyday clothing.
+      </p>
+
+      <h4>My Contributions</h4>
+
+      <ul>
+        <li>Conducted competitor and audience research.</li>
+        <li>Developed the brand and design direction.</li>
+        <li>Created and compared two storefront versions.</li>
+        <li>Implemented shopping and demo checkout features.</li>
+        <li>Documented testing and peer feedback.</li>
+      </ul>
+
+      <a class="button" href="the-edit.html">
+        Read Final Case Study
+      </a>
+
+      <a class="button"
+         href="https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-a.html">
+        Try Storefront
+      </a>
+
+      <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+        View Repository
+      </a>
+    </article>
+
+    <br>
+
+    <article class="card">
+      <h3>CAMPUS LOOP — Group Project</h3>
+
+      <p class="pending">
+        In Progress — Independent Peer Review Pending
+      </p>
+
+      <p>
+        CAMPUS LOOP is a proposed backpack brand designed
+        around the everyday needs of university students
+        and commuters.
+      </p>
+
+      <h4>My Individual Contributions</h4>
+
+      <ul>
+        <li>Researched the Fjällräven Kånken backpack.</li>
+        <li>Compared two positioning alternatives.</li>
+        <li>Supported the practical campus backpack direction.</li>
+        <li>Developed two student persona hypotheses.</li>
+        <li>Documented research and participated in team reviews.</li>
+      </ul>
+
+      <p>
+        An outside-classmate review was requested, but no
+        response was received. Independent feedback and
+        follow-up improvement testing remain pending.
+        Persona hypotheses have not been validated through
+        customer interviews.
+      </p>
+
+      <p>
+        I will update the existing case study when the
+        remaining group work is completed.
+      </p>
+
+      <a class="button"
+         href="https://mfnu906-ship-it.github.io/is117-group-business/research.html">
+        View Group Project
+      </a>
+
+      <a class="button"
+         href="https://github.com/mfnu906-ship-it/is117-group-business/blob/main/ghazia-member-2-contribution.md">
+        View My Contribution
+      </a>
+
+      <a href="https://github.com/mfnu906-ship-it/is117-group-business">
+        View Repository
+      </a>
+    </article>
+  </section>
+
+  <section>
+    <h2>6. Working Solution</h2>
+
+    <p>
+      My portfolio was developed using React and Next.js.
+      Both versions use reusable components to present
+      consistent project information in different layouts.
+    </p>
+
+    <p>The portfolio allows visitors to:</p>
+
+    <ul>
+      <li>Identify my career direction.</li>
+      <li>Explore both featured project case studies.</li>
+      <li>Find my individual contribution evidence.</li>
+      <li>View and download my public résumé.</li>
+      <li>Access my LinkedIn and GitHub profiles.</li>
+      <li>Open all three project repositories.</li>
+      <li>Compare the two portfolio layouts.</li>
+    </ul>
+
+    <a class="button" href="portfolio/version-a/">
+      Explore Working Portfolio
+    </a>
+  </section>
+
+  <section>
+    <h2>7. Peer Feedback</h2>
+
+    <p><strong>Reviewer:</strong> Muniba Sarwar</p>
+    <p><strong>GitHub:</strong> mfnu906-ship-it</p>
+    <p><strong>Improve review date:</strong> December 7, 2026</p>
+
+    <p>
+      I asked my classmate to review the portfolio from
+      a hiring manager's perspective and identify my
+      career role, projects, individual contributions,
+      résumé, professional profiles, and repositories.
+    </p>
+
+    <p>
+      She preferred Version A because the project
+      information appears earlier. She also recommended
+      keeping evidence links easy to notice and verifying
+      their destinations.
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/issues/5">
+        Issue #5 — Portfolio Planning Review
+      </a>
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/issues/7">
+        Issue #7 — Build and Improve Peer Review
+      </a>
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Meaningful Improvement</h2>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Before</h3>
+
+        <ul>
+          <li>Project evidence links appeared lower in the case studies.</li>
+          <li>Contribution evidence appeared as ordinary text links.</li>
+          <li>Visitors needed additional scrolling to locate evidence.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>After</h3>
+
+        <ul>
+          <li>Added Quick Access to Project Evidence.</li>
+          <li>Moved important links near each project title.</li>
+          <li>Converted evidence links into prominent buttons.</li>
+          <li>Added clearer project-specific link labels.</li>
+        </ul>
+      </article>
+
+    </div>
+
+    <p>
+      I updated the reusable React ProjectCard component
+      so that both portfolio versions could benefit from
+      the improvement without duplicating code.
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/pull/8">
+        Pull Request #8 — Portfolio Improvement
+      </a>
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/commit/120125a">
+        Implementation Commit
+      </a>
+    </p>
+
+    <a class="button" href="improve.html">
+      View Complete Improvement Record
+    </a>
+  </section>
+
+  <section>
+    <h2>9. Testing and Reviewer Retry</h2>
+
+    <h3>My Verification Checks</h3>
+
+    <ul>
+      <li>Next.js production build passed.</li>
+      <li>Both portfolio versions were generated.</li>
+      <li>GitHub Pages deployment completed.</li>
+      <li>Updated evidence buttons were confirmed in generated files.</li>
+      <li>Résumé and professional profile links were checked.</li>
+      <li>All three repository links were checked.</li>
+      <li>Individual desktop and mobile testing was documented.</li>
+    </ul>
+
+    <h3>Classmate Retry</h3>
+
+    <p>
+      After implementing the improvement, I requested
+      another review from Muniba.
+    </p>
+
+    <p>
+      She confirmed that the project website, repository,
+      and individual contribution buttons were easier to
+      notice and find. She continued to prefer Version A.
+    </p>
+
+    <p class="note">
+      The reviewer's public confirmation supports the
+      improvement in evidence visibility. Her public
+      comment does not document the device, browser,
+      or individual results for every requested live
+      browser check.
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/issues/7#issuecomment-7493619609">
+        View Reviewer Confirmation
+      </a>
+    </p>
+
+    <p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio/actions/runs/47895116277">
+        View Improvement Deployment Record
+      </a>
+    </p>
+  </section>
+
+  <section>
+    <h2>10. My Contributions and AI Assistance</h2>
+
+    <h3>My Individual Work</h3>
+
+    <ul>
+      <li>Identified my target career role and audience.</li>
+      <li>Researched employer responsibilities.</li>
+      <li>Planned and compared two portfolio layouts.</li>
+      <li>Organized project case studies and contribution evidence.</li>
+      <li>Requested and evaluated classmate feedback.</li>
+      <li>Updated the React ProjectCard component.</li>
+      <li>Ran the production build and documented verification.</li>
+      <li>Committed and published project improvements.</li>
+    </ul>
+
+    <h3>AI Assistance</h3>
+
+    <p>
+      I used ChatGPT to help organize research, evaluate
+      design alternatives, interpret peer feedback, assist
+      with React and HTML code, and prepare documentation
+      including this final project article.
+    </p>
+
+    <p>
+      My decisions were based on the target audience,
+      project requirements, peer feedback, and recorded
+      verification results.
+    </p>
+
+    <p>
+      AI assistance does not replace actual browser
+      testing or independent customer feedback.
+    </p>
+
+    <p>
+      My full career reflection remains private in Canvas.
+    </p>
+  </section>
+
+  <section>
+    <h2>11. Results, Learning, and Next Steps</h2>
+
+    <h3>Final Result</h3>
+
+    <p>
+      I selected the project-first portfolio as my final
+      version because it presents my work and supporting
+      evidence clearly. The improvement makes important
+      project resources easier to locate.
+    </p>
+
+    <h3>What I Learned</h3>
+
+    <p>
+      This project helped me understand the importance
+      of requirements gathering, audience-centered design,
+      reusable components, peer review, and testing.
+      These skills connect directly to my career interest
+      in business analysis.
+    </p>
+
+    <h3>Current Limitations</h3>
+
+    <ul>
+      <li>CAMPUS LOOP independent peer feedback remains pending.</li>
+      <li>Detailed independent browser test results remain undocumented.</li>
+      <li>The portfolio has not been evaluated by an actual hiring manager.</li>
+    </ul>
+
+    <h3>What I Would Try Next</h3>
+
+    <ul>
+      <li>Request feedback from an internship recruiter or hiring manager.</li>
+      <li>Measure how quickly visitors locate project evidence.</li>
+      <li>Update the CAMPUS LOOP case study after completion.</li>
+      <li>Add future business analysis and data analytics projects.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>12. Professional Profiles and Project Resources</h2>
+
+    <a class="button" href="Resume.pdf">
+      View Résumé
+    </a>
+
+    <a class="button" href="Resume.pdf" download>
+      Download Résumé
+    </a>
+
+    <a class="button"
+       href="https://www.linkedin.com/in/ghazia-javed-57a8023aa">
+      LinkedIn
+    </a>
+
+    <a class="button"
+       href="https://github.com/grrvbwpv6g-create">
+      GitHub Profile
+    </a>
+
+    <h3>All Three Project Repositories</h3>
+
+    <ol>
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-personal-portfolio">
+          Personal Portfolio Repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+          THE EDIT Repository
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business">
+          CAMPUS LOOP Repository
+        </a>
+      </li>
+    </ol>
+
+    <h3>Project Development Records</h3>
+
+    <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="plan.html">Plan</a></li>
+      <li><a href="build.html">Build A/B</a></li>
+      <li><a href="improve.html">Improve</a></li>
+    </ul>
+
+    <a class="button" href="portfolio/version-a/">
+      Open Final Portfolio
+    </a>
+
+  </section>
+
+</main>
+
+<footer>
+  Ghazia Javed | IS117 Personal Portfolio | Fall 2026
+</footer>
+
+</body>
+</html>
